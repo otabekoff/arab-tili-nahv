@@ -15,6 +15,10 @@ npm run docs:preview  # tayyor saytni ko'rish
 
 `docs/.vitepress/dist` papkasi — internetga joylanadigan tayyor sayt. Sayt GitHub Pages'da https://otabekoff.github.io/arab-tili-nahv/ manzilida turadi, shuning uchun `docs/.vitepress/config.mts` ichida `base: '/arab-tili-nahv/'`. Boshqa manzilga ko'chirilsa, `base` qiymatini o'zgartirib qayta yig'ing.
 
+## Saytni yangilash
+
+`main` tarmog'iga push qilinsa, `.github/workflows/deploy.yml` (Saytni yangilash) saytni yig'adi va GitHub Pages'ga joylaydi. Qo'lda ham ishga tushirsa bo'ladi: Actions › Saytni yangilash › Run workflow. `gh-pages` tarmog'i endi ishlatilmaydi.
+
 ## Tuzilishi
 
 - `docs/kirish.md`, `docs/kirish-testi.md` — kirish va darajani aniqlash testi
