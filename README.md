@@ -29,13 +29,14 @@ npm run docs:preview  # tayyor saytni ko'rish
 
 Boblardagi «Tekshirish kerak» belgilari va bob boshidagi sariq quti tekshiruv ro'yxatidagi tegishli bandga olib boradi.
 
-## Dizayn (Daftar)
+## Dizayn
 
-Sayt Daftar dizayn tizimida: yong'oq rangi (brend), Onest (matn va menyu), JetBrains Mono (kod), Noto Naskh Arabic (arabcha).
+Oddiy o'qish sahifasi: kulrang fon, bitta urg'u rangi (oxra), kuchli ranglar faqat to'rt holat uchun. Shriftlar: Onest (matn), Amiri (arabcha), JetBrains Mono (kod).
 
-- `docs/.vitepress/theme/tokens.css` — ranglar, shriftlar, oraliqlar, burchaklar (kunduzgi va tungi rejim)
-- `docs/.vitepress/theme/style.css` — komponentlar: sahifa varag'i, xato qutisi, o'zbekcha solishtirish, manba iqtiboslari, o'qituvchi tekshiruvi, jadvallar, mashq bloklari, qiyinlik nuqtalari, bosh sahifa
-- `docs/.vitepress/components.mjs` — kitobdagi takrorlanuvchi bloklarga (Ko'p uchraydigan xato, O'zbekcha bilan solishtiring, Mashq, Kashf qiling va h.k.) klass beradi
-- `docs/public/logo.svg`, `logo-dark.svg`, `favicon.svg` — logo: kvadrat ichidagi «ن», nuqtasi ramka chizig'ida
+- `docs/.vitepress/theme/tokens.css` — ranglar, shriftlar, burchaklar (kunduzgi va tungi rejim)
+- `docs/.vitepress/theme/style.css` — komponentlar: xato qutisi, manba iqtiboslari, o'qituvchi tekshiruvi, misol gaplar (ikki ustun), jadvallar, diagrammalar, bosh sahifa
+- `docs/.vitepress/theme/NahvMermaid.vue` — diagrammalarni sayt ranglarida, birma-bir chizadi
+- `docs/.vitepress/components.mjs` — takrorlanuvchi bloklarga klass beradi, bob nomidagi arabchani alohida qatorga oladi
+- `docs/public/logo.svg`, `logo-dark.svg`, `favicon.svg` — logo: oxra kvadrat ichida «ن»
 
-Ranglar qoidasi: ko'k, qizil, yashil va binafsha faqat to'rt holat (raf', nasb, jarr, jazm) uchun; to'q sariq faqat ko'p uchraydigan xatolar uchun; yong'oq rangi faqat «siz shu yerdasiz» va asosiy tugma uchun.
+Ranglar qoidasi: ko'k, qizil, yashil va binafsha faqat to'rt holat (raf', nasb, jarr, jazm) uchun; to'q sariq faqat ko'p uchraydigan xato belgisi uchun; oxra faqat havola, tanlangan bo'lim va asosiy tugma uchun.
