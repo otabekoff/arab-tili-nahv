@@ -1,0 +1,734 @@
+[
+ {
+  "text": "Boshlash",
+  "items": [
+   {
+    "text": "Kirish",
+    "link": "/kirish"
+   },
+   {
+    "text": "Darajani aniqlash testi",
+    "link": "/kirish-testi"
+   }
+  ]
+ },
+ {
+  "text": "1-qism. Asoslar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-01/"
+   },
+   {
+    "text": "1. Nahv ilmi",
+    "link": "/qism-01/bob-001"
+   },
+   {
+    "text": "2. Kalom va kalima",
+    "link": "/qism-01/bob-002"
+   },
+   {
+    "text": "3. Kalima qismlari",
+    "link": "/qism-01/bob-003"
+   },
+   {
+    "text": "4. Ism alomatlari",
+    "link": "/qism-01/bob-004"
+   },
+   {
+    "text": "5. Fe'l va alomatlari",
+    "link": "/qism-01/bob-005"
+   },
+   {
+    "text": "6. Harf",
+    "link": "/qism-01/bob-006"
+   },
+   {
+    "text": "7. I'rob va bino",
+    "link": "/qism-01/bob-007"
+   },
+   {
+    "text": "8. I'rob turlari",
+    "link": "/qism-01/bob-008"
+   },
+   {
+    "text": "9. I'rob alomatlari",
+    "link": "/qism-01/bob-009"
+   },
+   {
+    "text": "10. Lafziy, taqdiriy va mahalliy i'rob",
+    "link": "/qism-01/bob-010"
+   },
+   {
+    "text": "11. Mabniyot",
+    "link": "/qism-01/bob-011"
+   },
+   {
+    "text": "1-qism imtihoni",
+    "link": "/qism-01/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-01/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "2-qism. So'z turlari va ularning i'robi",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-02/"
+   },
+   {
+    "text": "12. Muzakkar va muannas",
+    "link": "/qism-02/bob-012"
+   },
+   {
+    "text": "13. Musanno",
+    "link": "/qism-02/bob-013"
+   },
+   {
+    "text": "14. Jam'i muzakkar solim",
+    "link": "/qism-02/bob-014"
+   },
+   {
+    "text": "15. Jam'i muannas solim",
+    "link": "/qism-02/bob-015"
+   },
+   {
+    "text": "16. Jam'i taksir",
+    "link": "/qism-02/bob-016"
+   },
+   {
+    "text": "17. Asmo'i xamsa",
+    "link": "/qism-02/bob-017"
+   },
+   {
+    "text": "18. G'ayri munsarif",
+    "link": "/qism-02/bob-018"
+   },
+   {
+    "text": "19. Maqsur, manqus, mamdud",
+    "link": "/qism-02/bob-019"
+   },
+   {
+    "text": "20. Muzori'ning i'robi va binosi",
+    "link": "/qism-02/bob-020"
+   },
+   {
+    "text": "21. Af'oli xamsa",
+    "link": "/qism-02/bob-021"
+   },
+   {
+    "text": "2-qism imtihoni",
+    "link": "/qism-02/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-02/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "3-qism. Nakira va ma'rifa",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-03/"
+   },
+   {
+    "text": "22. Nakira va ma'rifa",
+    "link": "/qism-03/bob-022"
+   },
+   {
+    "text": "23. Zamir",
+    "link": "/qism-03/bob-023"
+   },
+   {
+    "text": "24. Alam va ismi jins",
+    "link": "/qism-03/bob-024"
+   },
+   {
+    "text": "25. Ismi ishora",
+    "link": "/qism-03/bob-025"
+   },
+   {
+    "text": "26. Ismi mavsul",
+    "link": "/qism-03/bob-026"
+   },
+   {
+    "text": "27. Masdariya harflari va masdari muavval",
+    "link": "/qism-03/bob-027"
+   },
+   {
+    "text": "28. Al bilan ma'rifa",
+    "link": "/qism-03/bob-028"
+   },
+   {
+    "text": "3-qism imtihoni",
+    "link": "/qism-03/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-03/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "4-qism. Ismiya gap",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-04/"
+   },
+   {
+    "text": "29. Mubtado va xabar",
+    "link": "/qism-04/bob-029"
+   },
+   {
+    "text": "30. Xabar turlari",
+    "link": "/qism-04/bob-030"
+   },
+   {
+    "text": "31. Nakira bilan ibtido",
+    "link": "/qism-04/bob-031"
+   },
+   {
+    "text": "32. Taqdim, ta'xir va hazf",
+    "link": "/qism-04/bob-032"
+   },
+   {
+    "text": "4-qism imtihoni",
+    "link": "/qism-04/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-04/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "5-qism. Nosixlar: ismiya gapni o'zgartiruvchilar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-05/"
+   },
+   {
+    "text": "33. Kona va axavotlari",
+    "link": "/qism-05/bob-033"
+   },
+   {
+    "text": "34. Laysaga mushabbaha harflar",
+    "link": "/qism-05/bob-034"
+   },
+   {
+    "text": "35. Af'oli muqoraba",
+    "link": "/qism-05/bob-035"
+   },
+   {
+    "text": "36. Inna va axavotlari",
+    "link": "/qism-05/bob-036"
+   },
+   {
+    "text": "37. Inna hamzasi",
+    "link": "/qism-05/bob-037"
+   },
+   {
+    "text": "38. Lo nofiya lil-jins",
+    "link": "/qism-05/bob-038"
+   },
+   {
+    "text": "39. Zanna va axavotlari",
+    "link": "/qism-05/bob-039"
+   },
+   {
+    "text": "40. Ilg'o va ta'liq",
+    "link": "/qism-05/bob-040"
+   },
+   {
+    "text": "41. A'lama va aro",
+    "link": "/qism-05/bob-041"
+   },
+   {
+    "text": "5-qism imtihoni",
+    "link": "/qism-05/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-05/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "6-qism. Fe'liya gap va marfu' ismlar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-06/"
+   },
+   {
+    "text": "42. Lozim va muta'addi, jomid va mutasarrif",
+    "link": "/qism-06/bob-042"
+   },
+   {
+    "text": "43. Fo'il",
+    "link": "/qism-06/bob-043"
+   },
+   {
+    "text": "44. Fe'l va fo'il mutobaqasi",
+    "link": "/qism-06/bob-044"
+   },
+   {
+    "text": "45. Majhul fe'l va noib fo'il",
+    "link": "/qism-06/bob-045"
+   },
+   {
+    "text": "46. Fo'il va maf'ul tartibi",
+    "link": "/qism-06/bob-046"
+   },
+   {
+    "text": "47. Marfu'ot xulosasi",
+    "link": "/qism-06/bob-047"
+   },
+   {
+    "text": "6-qism imtihoni",
+    "link": "/qism-06/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-06/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "7-qism. Mansub ismlar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-07/"
+   },
+   {
+    "text": "48. Maf'ulun bih",
+    "link": "/qism-07/bob-048"
+   },
+   {
+    "text": "49. Maf'uli mutlaq",
+    "link": "/qism-07/bob-049"
+   },
+   {
+    "text": "50. Maf'ulun fih yoki zarf",
+    "link": "/qism-07/bob-050"
+   },
+   {
+    "text": "51. Maf'ulun li-ajlih",
+    "link": "/qism-07/bob-051"
+   },
+   {
+    "text": "52. Maf'ulun ma'ah",
+    "link": "/qism-07/bob-052"
+   },
+   {
+    "text": "53. Hol",
+    "link": "/qism-07/bob-053"
+   },
+   {
+    "text": "54. Tamyiz",
+    "link": "/qism-07/bob-054"
+   },
+   {
+    "text": "55. Istisno",
+    "link": "/qism-07/bob-055"
+   },
+   {
+    "text": "56. Munodo",
+    "link": "/qism-07/bob-056"
+   },
+   {
+    "text": "57. Munodoning tobe'i",
+    "link": "/qism-07/bob-057"
+   },
+   {
+    "text": "58. Munodoning maxsus holatlari",
+    "link": "/qism-07/bob-058"
+   },
+   {
+    "text": "59. Tarxim",
+    "link": "/qism-07/bob-059"
+   },
+   {
+    "text": "60. Istig'osa va nudba",
+    "link": "/qism-07/bob-060"
+   },
+   {
+    "text": "61. Ixtisos",
+    "link": "/qism-07/bob-061"
+   },
+   {
+    "text": "62. Ig'ro va tahzir",
+    "link": "/qism-07/bob-062"
+   },
+   {
+    "text": "63. Ishtig'ol",
+    "link": "/qism-07/bob-063"
+   },
+   {
+    "text": "64. Tanozu'",
+    "link": "/qism-07/bob-064"
+   },
+   {
+    "text": "65. Mansubot xulosasi",
+    "link": "/qism-07/bob-065"
+   },
+   {
+    "text": "7-qism imtihoni",
+    "link": "/qism-07/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-07/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "8-qism. Majrur ismlar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-08/"
+   },
+   {
+    "text": "66. Huruful-jarr",
+    "link": "/qism-08/bob-066"
+   },
+   {
+    "text": "67. Zoida jarr harflari va jarr harfining tushishi",
+    "link": "/qism-08/bob-067"
+   },
+   {
+    "text": "68. Izofa",
+    "link": "/qism-08/bob-068"
+   },
+   {
+    "text": "69. Izofa ahkomi",
+    "link": "/qism-08/bob-069"
+   },
+   {
+    "text": "70. Majrurot xulosasi",
+    "link": "/qism-08/bob-070"
+   },
+   {
+    "text": "8-qism imtihoni",
+    "link": "/qism-08/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-08/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "9-qism. Tobe'lar: oldingi so'zga ergashuvchilar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-09/"
+   },
+   {
+    "text": "71. Tobe'",
+    "link": "/qism-09/bob-071"
+   },
+   {
+    "text": "72. Na't",
+    "link": "/qism-09/bob-072"
+   },
+   {
+    "text": "73. Atfi nasaq",
+    "link": "/qism-09/bob-073"
+   },
+   {
+    "text": "74. Atfi bayon",
+    "link": "/qism-09/bob-074"
+   },
+   {
+    "text": "75. Tavkid",
+    "link": "/qism-09/bob-075"
+   },
+   {
+    "text": "76. Badal",
+    "link": "/qism-09/bob-076"
+   },
+   {
+    "text": "9-qism imtihoni",
+    "link": "/qism-09/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-09/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "10-qism. Fe'l kabi amal qiluvchi ismlar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-10/"
+   },
+   {
+    "text": "77. Masdar amali",
+    "link": "/qism-10/bob-077"
+   },
+   {
+    "text": "78. Ismi fo'il amali",
+    "link": "/qism-10/bob-078"
+   },
+   {
+    "text": "79. Mubolag'a siyg'alari va ismi maf'ul",
+    "link": "/qism-10/bob-079"
+   },
+   {
+    "text": "80. Sifati mushabbaha",
+    "link": "/qism-10/bob-080"
+   },
+   {
+    "text": "81. Ismi tafzil",
+    "link": "/qism-10/bob-081"
+   },
+   {
+    "text": "82. Ismi fe'l va asmo' al-asvot",
+    "link": "/qism-10/bob-082"
+   },
+   {
+    "text": "10-qism imtihoni",
+    "link": "/qism-10/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-10/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "11-qism. Fe'l i'robi",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-11/"
+   },
+   {
+    "text": "83. Muzori' raf'i",
+    "link": "/qism-11/bob-083"
+   },
+   {
+    "text": "84. Navosib",
+    "link": "/qism-11/bob-084"
+   },
+   {
+    "text": "85. Javozim",
+    "link": "/qism-11/bob-085"
+   },
+   {
+    "text": "86. Shart va jazo",
+    "link": "/qism-11/bob-086"
+   },
+   {
+    "text": "87. Javobning fa bilan kelishi",
+    "link": "/qism-11/bob-087"
+   },
+   {
+    "text": "88. Talab javobida jazm",
+    "link": "/qism-11/bob-088"
+   },
+   {
+    "text": "89. G'ayri jozim shart adotlari",
+    "link": "/qism-11/bob-089"
+   },
+   {
+    "text": "90. Nun bilan tavkid",
+    "link": "/qism-11/bob-090"
+   },
+   {
+    "text": "11-qism imtihoni",
+    "link": "/qism-11/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-11/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "12-qism. Maxsus uslublar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-12/"
+   },
+   {
+    "text": "91. Ta'ajjub",
+    "link": "/qism-12/bob-091"
+   },
+   {
+    "text": "92. Madh va zamm",
+    "link": "/qism-12/bob-092"
+   },
+   {
+    "text": "93. Adad",
+    "link": "/qism-12/bob-093"
+   },
+   {
+    "text": "94. Kinoyoti adad",
+    "link": "/qism-12/bob-094"
+   },
+   {
+    "text": "95. Istifhom",
+    "link": "/qism-12/bob-095"
+   },
+   {
+    "text": "96. Nafy",
+    "link": "/qism-12/bob-096"
+   },
+   {
+    "text": "97. Qasam",
+    "link": "/qism-12/bob-097"
+   },
+   {
+    "text": "98. Hikoya va nom qilib qo'yilgan so'zlar i'robi",
+    "link": "/qism-12/bob-098"
+   },
+   {
+    "text": "12-qism imtihoni",
+    "link": "/qism-12/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-12/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "13-qism. Gap qurilishi va harflar",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-13/"
+   },
+   {
+    "text": "99. Jumlalarning mahalli",
+    "link": "/qism-13/bob-099"
+   },
+   {
+    "text": "100. Shibhu jumla ta'alluqi",
+    "link": "/qism-13/bob-100"
+   },
+   {
+    "text": "101. Omil va ma'mul",
+    "link": "/qism-13/bob-101"
+   },
+   {
+    "text": "102. Ar-rutba va tartib al-kalom",
+    "link": "/qism-13/bob-102"
+   },
+   {
+    "text": "103. Al-ixbor bil-laziy",
+    "link": "/qism-13/bob-103"
+   },
+   {
+    "text": "104. Ma'oni al-huruf",
+    "link": "/qism-13/bob-104"
+   },
+   {
+    "text": "105. Tanvin anvo'i",
+    "link": "/qism-13/bob-105"
+   },
+   {
+    "text": "13-qism imtihoni",
+    "link": "/qism-13/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-13/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "14-qism. I'rob amaliyoti",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Qism haqida",
+    "link": "/qism-14/"
+   },
+   {
+    "text": "106. I'rob usuli",
+    "link": "/qism-14/bob-106"
+   },
+   {
+    "text": "107. Namunaviy i'roblar",
+    "link": "/qism-14/bob-107"
+   },
+   {
+    "text": "14-qism imtihoni",
+    "link": "/qism-14/imtihon"
+   },
+   {
+    "text": "Javoblar",
+    "link": "/qism-14/javoblar"
+   }
+  ]
+ },
+ {
+  "text": "Ilova",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Ilova haqida",
+    "link": "/ilova/"
+   },
+   {
+    "text": "109. Atamalar lug'ati",
+    "link": "/ilova/atamalar"
+   },
+   {
+    "text": "110. So'zlik (ا – خ)",
+    "link": "/ilova/sozlik-1"
+   },
+   {
+    "text": "110. So'zlik (د – ق)",
+    "link": "/ilova/sozlik-2"
+   },
+   {
+    "text": "110. So'zlik (ك – ي)",
+    "link": "/ilova/sozlik-3"
+   },
+   {
+    "text": "111. Ko'rsatkich",
+    "link": "/ilova/korsatkich"
+   }
+  ]
+ },
+ {
+  "text": "O'qituvchi uchun",
+  "items": [
+   {
+    "text": "Tekshiruv ro'yxati",
+    "link": "/tekshiruv"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1305 @@
+---
+title: "111. Ko'rsatkich (indeks) الفِهْرِسُ"
+---
+
+# 111. Ko'rsatkich (indeks) الفِهْرِسُ
+
+Bu ko'rsatkich kerakli mavzu, atama, qoida yoki ko'p beriladigan savolni tez topishga yordam beradi; arabcha harf va so'zlar oxirida, «Arabcha so'z va harflar» bo'limida, arab alifbosi tartibida berilgan. Raqamlar sahifa emas, bob raqamlari («bob»): masalan, «29» — 29-bob; bir nechta bob bo'lsa, asosiy bob qalin harf bilan birinchi turadi. «→» belgisi sizni boshqa so'z ostiga yuboradi.
+
+
+## A
+
+- **adad (son va sanaluvchi)** — **93**, 11, 50, 54, 94
+  - bir va ikki: sifat kabi — 93
+  - uchdan o'ngacha: teskari jins — 93
+  - o'n birdan o'n to'qqizgacha (murakkab sonlar) — 11, 93
+  - o'nliklar (20–90) va ma'tuf sonlar (21–99) — 93
+  - yuz va ming — 93
+  - tartib sonlari — 93
+  - sonni ma'rifa qilish — 93
+  - son tamyizi — 54, 93
+  - ikki jinsli ma'dud — 93
+  - murakkab son muzof bo'lsa — 93
+  - kinoya so'zlari (kam, ka'ayyin, kazo) — 94
+- **adad tamyizi** → tamyiz
+- **adl** — 18
+- **adot (i'rob xulosasida)** — 106
+- **af'oli muqoraba (yaqinlik, umid va boshlash fe'llari)** — **35**, 47, 65
+  - muqoraba fe'llari — 35
+  - rajo' fe'llari — 35
+  - xabari faqat muzori' jumla — 35
+  - xabardagi أَنْ — 35
+  - jomid va mutasarrif — 35, 42
+  - tom عَسَى، اخْلَوْلَقَ، أَوْشَكَ — 35
+- **af'oli qulub** → qalb fe'llari
+- **af'oli tahvil (aylantirish fe'llari)** — 39
+- **af'oli xamsa (besh fe'l)** — **21**, 9, 20, 83, 84, 85
+  - raf'i: nunning sobit qolishi — 21
+  - nasb va jazm: nunning hazfi — 21
+  - alif, vov va yo: fo'il — 21
+  - ta'kid nuni bilan — 21, 90
+  - viqoya nuni bilan — 21
+  - ad-Durusdagi nomi: al-amsila al-xamsa — 21
+- **«agar ... bo'lsa» (shart gap)** → shart va jazo
+- **ahdiy «al»** — 28
+- **«al» (ال)** — **28**, 4, 22, 69, 72
+  - ism alomati — 4
+  - qanday o'qiladi: vasl hamzasi, shamsiy va qamariy lom — 28
+  - zoida «al» — 28
+  - mavsuliy «al» — 26, 28
+  - g'alaba «al»i — 28
+  - nakirani ma'rifa qiladi — 22, 28
+  - tanvin bilan birga kelmaydi — 4, 72
+  - muzofga «al» qachon kiradi — 69
+  - «al»li ismni chaqirish — 56
+  - ismi fo'il va «al» — 78
+  - sifati mushabbaha va «al» — 80
+  - ismi tafzil «al» bilan — 81
+  - sonni ma'rifa qilish — 93
+- **«al» bilan ma'rifa** → «al»
+- **al-amsila al-xamsa** → af'oli xamsa
+- **al-ixbor bil-laziy (gapni «allaziy» bilan qayta qurish)** — 103
+  - to'rt qadam — 103
+  - moslik: mavsul, xabar va zamir — 103
+  - qaysi ism haqida xabar berib bo'lmaydi — 103
+  - «al» bilan xabar berish — 103
+- **al-Jurjoniyning «Yuz omil»i** — 101
+- **«al»li g'ayri munsarif** — 16, 18
+- **alam (atoqli ot)** — **24**, 14, 18, 22, 56
+  - ism, kunya, laqab — 24
+  - ism va laqab tartibi — 24, 74
+  - murtajal va manqul alam — 24
+  - mufrad va murakkab alam — 24
+  - izofiy, mazjiy va isnodiy alam — 24
+  - alam shaxs va alam jins — 24
+  - g'alaba bilan alam — 24, 28
+  - «ال» kirsa — 22, 28
+  - jam'i muzakkar solim sharti — 14
+  - g'ayri munsarif alam — 18
+  - munodo bo'lganda — 56
+  - مَنْ bilan so'rash (hikoya) — 98
+  - musanno va ko'plik shaklidagi alam — 13, 14
+- **a'lama va aro (uch maf'ulli fe'llar)** — **41**, 45
+  - uch maf'ulning i'robi — 41
+  - yana besh fe'l: أَنْبَأَ، نَبَّأَ، أَخْبَرَ، خَبَّرَ، حَدَّثَ — 41
+  - ikki maf'ulli أَعْلَمَ va أَرَى — 41
+  - ilg'o, ta'liq va tushirish — 41
+  - majhul shakli — 41, 45
+- **alif (i'rob belgisi)** — **9**, 13, 17
+- **alif maqsura** → maqsur
+- **alomat** → ism alomatlari; fe'l alomatlari; i'rob alomatlari
+- **alomati i'rob** → i'rob alomatlari
+- **amal (omilning ishi)** — **101**, 7
+- **amaliy mashg'ulot** — har bob oxirida (Kirish, 4-bo'lim)
+- **amr (buyruq fe'li)** — **5**, 11, 85
+  - binosi — 7, 11
+  - mabniymi yoki majzummi — 11, 85
+  - ta'kid nuni bilan — 11, 90
+  - amr ma'nosidagi ismlar — 3, 82
+- **amr lomi (لَامُ الأَمْرِ)** — **85**, 104
+- **aniq ism** → ma'rifa
+- **aniqlik zinapoyasi (qaysi ma'rifa aniqroq)** — **22**, 24, 68
+- **anna** → inna hamzasi
+- **arz harflari** — 104
+- **asl belgilar (i'robda)** — **9**, 47, 65, 70
+- **asmo' al-asvot (tovush so'zlari)** — 82
+- **asmo'i xamsa (beshta ism)** — **17**, 9, 16, 24
+  - to'rt shart — 9, 17
+  - beshtami yoki oltitami — 9, 17
+  - ذُو ning sharti — 17
+  - فُو va حَمٌ — 17
+  - kunyada (أَبُو، أَبَا، أَبِي) — 24
+  - siniq ko'plikda — 16
+  - mutakallim yo'i bilan — 17
+- **atamalar lug'ati (Mustalahot lug'ati)** — 109 (Ilova)
+- **atamalar qanday yoziladi** — Kirish, 7-bo'lim
+- **atf** → atfi nasaq; atfi bayon
+- **atfi bayon (izohlovchi)** — **74**, 71, 76
+  - nakira atfi bayon — 74
+  - atfi bayonmi yoki badalmi — 74, 76
+  - munododa — 57, 74
+  - أَيْ dan keyingi so'z — 104
+- **atfi nasaq (bog'lovchi bilan bog'lash)** — **73**, 71
+  - ma'tuf va ma'tufun alayh — 73
+  - وَ: mutlaq jam' — 73
+  - فَ va ثُمَّ: tartib — 73
+  - حَتَّى: «hatto» — 73
+  - أَوْ va أَمْ: «yoki» — 73
+  - بَلْ، لٰكِنْ، لَا — 73
+  - zamirga atf — 73
+  - fe'l va jumlaga atf — 73
+  - inna ismiga atf — 36
+  - «lo»ning ismiga atf — 38
+  - majrur zamirga atf — 52, 73
+- **audio (QR kodlar)** — Kirish, 9-bo'lim
+- **avval kashf, keyin qoida** — Kirish, 4-bo'lim
+- **axavot** → kona va axavotlari; inna va axavotlari; zanna va axavotlari
+- **ayol jinsi** → muzakkar va muannas
+
+## B
+
+- **badal (o'rinbosar)** — **76**, 55, 57, 71
+  - badali kull (to'liq badal) — 76
+  - badali ba'z (bo'lak badali) — 76
+  - badali ishtimol (aloqador badal) — 76
+  - muboyin badal: g'alat, nisyon, izrob — 76
+  - fe'ldan fe'l badali — 76
+  - jumla badal — 76
+  - istisnodagi badal — 55, 76
+  - nidodagi badal — 57, 76
+  - so'roq va shart ismidan badal — 76, 95
+  - zamir va badal — 76
+  - atfi bayondan farqi — 74, 76
+- **Basra va Kufa (ixtiloflar)** — 7, 11, 29, 43, 46, 63, 64, 102
+- **belgisiz muannas** — 12
+- **besh fe'l** → af'oli xamsa
+- **beshta ism** → asmo'i xamsa
+- **«bilan birga»** → maf'ulun ma'ah
+- **bino (o'zgarmaslik)** — **7**, 11
+  - bino alomatlari — 11
+  - moziyning binosi — 11
+  - amrning binosi — 11
+  - muzori' qachon mabniy — 11, 20
+  - ism nega mabniy bo'ladi — 7, 11
+- **binoda o'rinbosarlar** — 11
+- **bir nechta hol** — 53
+- **bir nechta na't** — 72
+- **bir nechta tobe'** — 71, 102
+- **bir nechta xabar** → ta'addudi xabar
+- **bog'lovchi** → atfi nasaq
+- **bosh jadval (i'rob belgilari)** — 9
+- **buyruq** → amr; talab; ismi fe'l
+- **«bo'lganida edi» (لَوْ، لَوْلَا)** → g'ayri jozim shart adotlari
+
+## D
+
+- **darajani aniqlash testi** — Kitob boshida (Kirish testi)
+- **darsliklar (Ojurrumiyya, Qatr, Alfiyya va Ibn Aqil, Jome' ad-durus, ad-Durus an-nahviyya, an-Nahv at-tatbiqiy)** — 1; shuningdek Kirish va har bobning «Chuqurroq» qismi
+- **doim izofada keladigan ismlar** — 69
+- **doimiy qahramonlar** — Kirish, 8-bo'lim
+- **du'o lomi va du'o «lo»si** — 85
+- **duo masdarlari** — 49
+- **durus** → darsliklar
+
+## E
+
+- **«edi» (o'tgan zamonda bog'lama)** → kona va axavotlari
+- **ega** → mubtado; fo'il
+- **«emas»** → laysaga mushabbaha harflar; nafy
+- **erkak va ayol jinsi** → muzakkar va muannas
+- **erkin tartib (rutba g'ayri mahfuza)** — 102
+- **«ey!»** → munodo
+- **«eng ...», «-roq»** → ismi tafzil
+
+## F
+
+- **fadla (gapning qo'shimcha qismi)** — **106**, 71
+- **«faqat» (cheklash)** — 32, 36, 46, 55
+- **far'iy belgilar (harf va o'rinbosar belgilar)** — **9**, 13, 14, 15, 17, 21, 47, 65, 70
+- **fatha (i'rob belgisi)** — 8, 9
+  - g'ayri munsarifda jarr belgisi — 18
+  - jam'i muannas solimda nasb fatha emas — 15
+- **fe'l** — **3**, 5, 42
+  - uch turi: moziy, muzori', amr — 5
+  - nahvga oid turlari — 42
+  - ism bilan chegarasi (bahsli so'zlar) — 3, 5
+  - binosi — 11, 20
+  - fe'l i'robi iboralari — 106
+  - tushib qolishi — 43, 48, 49
+- **fe'l alomatlari** — 5
+- **fe'l i'robi** → muzori'
+- **fe'l va fo'il mutobaqasi** — **44**, 12, 16
+  - jinsda: ta'nis tosi — 12, 44
+  - «أَكَلُونِي البَرَاغِيثُ» lahjasi — 29, 43, 44
+  - jam'i muannas solim fo'il — 44
+  - siniq ko'plik fo'il — 16, 44
+- **fe'liya gap (fe'liya jumla)** — **43**, 30, 46
+  - qurish va tartibini tanlash — 46, 102
+  - xabar bo'lganda — 30
+- **fe'lni nun bilan kuchaytirish** → nun bilan tavkid
+- **fujoiya إِذَا** — 32, 37, 87, 89
+- **fo'il (ish bajaruvchi)** — **43**, 44, 46, 47
+  - ochiq ism yoki zamir — 23, 43
+  - masdari muavval fo'il — 27, 43
+  - lafzan majrur fo'il — 43, 67
+  - mansub kelishi — 43
+  - fe'ldan oldin kelmaydi — 43, 46
+  - gapdan tushib qolmaydi — 43
+  - topish tartibi — 43
+  - ismi fo'ilning fo'ili — 78
+  - masdarning fo'ili — 77
+  - نِعْمَ va بِئْسَ ning fo'ili — 92
+  - ismi fe'lning fo'ili — 82
+- **fo'il va maf'ul tartibi (so'z tartibi)** — **46**, 102
+  - asl tartib — 46
+  - fo'il albatta oldinda — 46
+  - maf'ul albatta oldinda — 46
+  - maf'ul fe'ldan ham oldinga o'tishi — 46
+  - chalkashlik bo'lsa — 46
+
+## G
+
+- **«ga kelsak» (أَمَّا)** → g'ayri jozim shart adotlari
+- **gap** → kalom; jumla
+- **gap qanday tuziladi?** → gap qurish; so'z tartibi
+- **gap qurish** — **102**, 32, 33, 35, 46
+  - ismiya gapni qurish — 32
+  - kona bilan gap — 33
+  - fe'liya gapni qurish — 46
+  - o'zbekcha tartibdan farqi — 102
+- **gaplarning i'rob o'rni** → jumlalarning mahalli
+
+## H
+
+- **«hali ... madi» (لَمَّا)** — 85
+- **haqiqiy na't** — 72
+- **haqiqiy va majoziy muannas** — 12, 44
+- **harf (yordamchi so'z)** — **6**, 3, 104
+  - alomati (alomati yo'qligi) — 6
+  - mabno harfi va ma'no harfi — 6
+  - qaysi so'zga kiradi — 6
+  - omil va otil harflar — 6, 101
+  - hamma harflar mabniy — 6, 11
+  - harfmi yoki ism: bahsli so'zlar — 6
+  - muta'alliqqa muhtoj bo'lmagan harflar — 100
+- **harflarning ma'nolari** → ma'oni al-huruf
+- **«hatto» (حَتَّى)** — 66, 73, 84
+- **hayrat** → ta'ajjub
+- **hayrat bildiruvchi chaqiruv (يَا لَلْعَجَبِ)** — 58, 60
+- **hazf (tushirish)** — **32**, 33, 36, 38, 48, 49, 53, 56, 69
+  - mubtado yoki xabarni — 32
+  - xabarni tushirish vojib — 32
+  - mubtadoni tushirish vojib — 32
+  - كَانَ ning tushishi — 33
+  - inna xabarining tushishi — 36
+  - «lo» xabarining tushishi — 38
+  - maf'ul bihni tushirish — 48
+  - maf'ul bihning fe'lini tushirish — 48
+  - maf'uli mutlaqning omilini — 49
+  - holni va omilini — 53
+  - nido harfini — 56
+  - munodoning o'zi — 56
+  - jarr harfini — 67
+  - man'ut yoki na't — 72
+  - shart yoki javob — 86
+- **«hech ... yo'q»** → lo nofiya lil-jins
+- **Hijoz va Tamim lahjalari** — 11, 34, 55, 96
+- **hijoziya «mo»** — **34**, 96
+- **hikoya (so'zni aynan keltirish)** — **98**, 10, 24
+  - so'zni so'z sifatida keltirish — 98
+  - gapni keltirish — 98
+  - أَيٌّ va مَنْ bilan — 98
+  - alamni مَنْ bilan qaytarish — 98
+  - nom bo'lib qolgan so'z va gap — 24, 98
+  - taqdiriy i'rob sababi — 10, 98
+- **Himyar lahjasi** — 28
+- **hol (holat)** — **53**, 72, 99
+  - nakira sohibul-hol — 53
+  - so'z, jumla, shibhu jumla — 53
+  - ta'kid holi — 53
+  - na't va tamyizdan farqi — 53, 54, 72
+  - nega tobe' emas — 71
+  - jumla hol — 53, 99
+  - masdar hol bo'ladimi — 53
+  - ta'ajjubdan keyin — 91
+- **hol vovi** — **53**, 99
+- **holat bildiruvchi** → hol
+- **huruful-jarr** → jarr harflari
+
+## I
+
+- **ibtido (mubtadoning omili)** — 29, 101
+- **ibtido lomi** — 31, 32, 104
+- **ibtidoiya jumla** — 99
+- **idrob** — 76, 95
+- **ifrodiy ismi jins** — 24
+- **«ikkalasi ham» (كِلَا)** → tavkid
+- **ikki maf'ulli fe'llar** — 39, 41, 42, 45, 48
+- **ikki ma'noli gap** — 10, 46, 52, 88, 106, 107
+  - ikki maqsur ism bo'lsa, kim fo'il — 46
+  - «birga»mi yoki «ikkalasi ham» — 52
+  - ma'noga qarab ikki xil o'qish — 88
+  - i'rob ma'noga ergashadi — 106
+  - bir nechta yo'lni aytish — 107
+  - bitta so'z: ikki qarash — 10
+- **ikkilik** → musanno
+- **ilhoq alifi** — 18, 19
+- **illat harfi** → oxiri illatli fe'l; maqsur; manqus
+- **ilg'o (qalb fe'llarining amaldan qolishi)** — **40**, 41
+  - fe'l o'rtada yoki oxirda — 40
+  - ilg'o qilingan gapni i'rob qilish — 40
+  - ilg'o va ta'liq farqi — 40
+- **imtihon** → qism imtihonlari
+- **inkor** → nafy
+- **inna hamzasi (inna yoki anna)** — **37**, 40
+  - masdar sinovi — 37
+  - kasra vojib bo'lgan o'rinlar — 37
+  - fatha vojib bo'lgan o'rinlar — 37
+  - ikkala o'qish joiz — 37
+  - qasamdan keyin — 37
+  - ta'liqda — 40
+- **inna va axavotlari** — **36**, 37, 47, 65
+  - olti harf va ularning ma'nosi — 36
+  - xabar turlari va o'rni — 36
+  - ismiga atf — 36
+  - taxfif (yengillashtirish) — 36
+  - xabarining tushishi — 36
+- **i'rob** — **7**, 8, 9, 10, 106
+  - iboralari — 100, 106
+  - satrini yozish — 106
+  - qisqa va to'liq i'rob — 106
+  - namunalari — 107 (va har bobning «Misollar va i'rob namunasi» qismi)
+  - ma'noga ergashadi — 106
+  - i'rob qiluvchi qayerda adashadi — 107
+- **i'rob alomatlari (i'rob belgilari)** — **9**, 47, 65, 70
+  - raf' belgilari — 47
+  - nasb belgilari — 65
+  - jarr belgilari — 70
+  - jazm belgilari — 85
+- **i'rob amaliyoti (14-qism)** → i'rob usuli; namunaviy i'roblar
+- **i'rob sxemasi (qaror daraxti)** — har bobda (Kirish, 4-bo'lim)
+- **i'rob turlari (so'z oxirining to'rt holati)** — 8
+- **i'rob ustaxonasi (aralash)** — 47, 65, 70
+- **i'rob usuli (qanday i'rob qilinadi)** — 106
+  - yetti qadam — 106
+  - i'rob satrini yozish — 106
+  - ism i'robi iboralari — 106
+  - fe'l i'robi iboralari — 106
+  - mabniy ismlar va harflar iboralari — 106
+  - jumla va shibhu jumla i'robi — 106
+  - umda, fadla va adot — 106
+  - bosqichma-bosqich amaliyot — 106
+- **i'robdan o'rni yo'q jumlalar** — 99
+- **i'robi mahalliy** → mahalliy i'rob
+- **i'robi taqdiriy** → taqdiriy i'rob
+- **ism** — **3**, 4
+  - ta'rifi turli kitoblarda — 3
+  - ism i'robi iboralari — 106
+  - mabniy ismlar — 11
+- **ism alomatlari** — 4
+  - «ال» — 4
+- **ism ishora** → ismi ishora
+- **ism tafzil** → ismi tafzil
+- **ismi fe'l** — **82**, 88
+  - zamoniga ko'ra uch turi — 82
+  - murtajal, manqul, ma'dul — 82
+  - tanvini: ma'rifa va nakira — 82
+  - javobidagi muzori' — 82, 88
+- **ismi fo'il** — **78**, 29, 33, 79, 80
+  - «al»li ismi fo'il — 78
+  - maf'uliga muzof — 69, 78
+  - masdardan farqi — 78
+  - sifati mushabbahadan farqi — 80
+- **ismi ishora (ko'rsatish olmoshi)** — **25**, 22, 56, 57
+  - yaqin, o'rta va uzoq — 25
+  - هَا tanbih — 25
+  - xitob kofi va uzoqlik lomi — 25
+  - joyga ishora — 25
+  - ishora ismidan keyingi ism — 25, 74
+  - munodo bo'lganda — 56, 57
+- **ismi jins** — 24
+  - jam'iy va ifrodiy — 24
+  - son bilan — 93
+- **ismi maf'ul** — **79**, 29, 39
+  - majhul fe'l kabi ishlaydi — 79
+  - ikki maf'ulli fe'ldan — 79
+  - noib fo'iliga izofa — 79
+- **ismi masdar** — 77
+- **ismi mavsul (nisbiy olmosh)** — **26**, 22, 27, 103
+  - sila va oid — 26
+  - xos mavsullar — 26
+  - ikkilik mavsul — 26
+  - mushtarak mavsullar — 26
+  - أَيٌّ، ذَا، ذُو — 26
+  - mavsuliy «al» — 26, 28
+  - masdariya harflari bilan bir oila — 27
+- **ismi tafzil (qiyosiy va orttirma daraja)** — **81**, 54, 92
+  - أَشَدُّ va أَكْثَرُ bilan yasash — 81
+  - مِنْ bilan — 81
+  - «ال» bilan — 81
+  - izofada — 81
+  - «surma masalasi» — 81
+  - tamyiz bilan — 54
+  - ta'ajjub va madh bilan solishtirish — 92
+- **isnod** — **4**, 2
+- **istifhom (so'roq)** — **95**, 31, 32, 46, 102
+  - hamza va هَلْ — 95
+  - so'roq ismlari — 95
+  - مَا va مَاذَا — 95
+  - so'roq ismining i'robi — 95
+  - javob: نَعَمْ، لَا، بَلَى — 95
+  - savol shaklida, lekin savol emas — 95
+  - so'roq so'zi gap boshida — 32, 46, 102
+  - nakira mubtadoni oqlaydi — 31
+- **isti'nofiya jumla** — 99
+- **istiqbol harflari (سَـ va سَوْفَ)** — 104
+- **istisno (chiqarib qo'yish)** — **55**, 76
+  - uch bo'lak va sakkiz vosita — 55
+  - tamm mujab — 55
+  - tamm manfiy — 55
+  - noqis (mufarrag') istisno — 55
+  - muttasil va munqati' — 55
+  - غَيْرُ va سِوَى — 55
+  - خَلَا، عَدَا، حَاشَا — 55
+  - لَيْسَ va لَا يَكُونُ — 55
+  - takroriy إِلَّا — 55
+- **istig'osa (yordamga chaqirish)** — 60
+  - ikki lom — 60
+- **itba'** — 74
+- **ivaz tanvini** — 105
+- **ixtisos (ajratib ko'rsatish)** — **61**, 102
+  - qaysi zamirdan keyin — 61
+  - mukhtass shakllari — 61
+  - munododan farqi — 61
+- **izofa (qaratqich birikma)** — **68**, 22, 69
+  - muzof nimani yo'qotadi — 68
+  - ma'nolari: لِـ، مِنْ، فِي — 68
+  - ta'rif va taxsis — 68, 69
+  - izofa zanjiri — 68
+  - izofadan keyingi sifat — 68
+  - nakirani ma'rifa qiladi — 22, 68
+- **izofa ahkomi (izofa qoidalari)** — 69
+  - ma'naviy va lafziy izofa — 68, 69
+  - muzofga «al» — 69
+  - jumlaga muzof bo'ladigan so'zlar — 69
+  - muzof ilayh tushganda — 69, 105
+  - mutakallim yo'iga izofa — 10, 69
+  - muzofni tushirish — 69
+  - muzof va muzof ilayhni ajratish — 68, 69
+- **izohlovchi** → atfi bayon
+- **ig'ro** → ig'ro va tahzir
+- **ig'ro va tahzir (undash va ogohlantirish)** — 62
+- **ish bajaruvchi** → fo'il
+- **ishtig'ol** — 63
+  - nasb vojib — 63
+  - raf' vojib — 63
+  - nasb afzal — 63
+  - ikkalasi teng va raf' afzal — 63
+  - oldinga chiqqan maf'uldan farqi — 46, 63
+
+## J
+
+- **jadval** → xulosa jadvallari; sxema
+- **jam'i muannas solim (sog'lom ayol ko'pligi)** — **15**, 9, 38, 44
+  - nasbda ham kasra — 15
+  - «soxta o'xshashlar» — 15
+  - qaysi so'zlardan yasaladi — 15
+  - أُولَاتُ va nomlar — 15
+  - «lo»ning ismi bo'lganda — 38
+  - fo'il bo'lganda fe'l — 44
+- **jam'i muzakkar solim (sog'lom erkak ko'pligi)** — **14**, 9
+  - raf'da vov, nasb va jarrda yo — 14
+  - alam sharti — 14
+  - sifat sharti — 14
+  - nunning harakati va izofada tushishi — 14, 68
+  - mulhaqlar — 14
+  - oxiri alif yoki yo bo'lgan ism — 14, 19
+- **jam'i qilla va jam'i kasra** — 16, 93
+- **jam'i taksir (siniq ko'plik)** — 16
+  - i'robi birlik kabi — 16
+  - tanvin olmaydigan siniq ko'pliklar — 16, 18
+- **jam'iy ismi jins** — 24
+- **jarr (majrurlik)** — **8**, 70
+  - belgilari — 9, 70
+  - jarrning sabablari — 70
+  - faqat ismda — 4, 70
+  - xafz nomi — 8
+- **jarr harflari (huruful-jarr)** — **66**, 4, 67
+  - yigirma harf — 66
+  - faqat ochiq ismga kiradiganlar — 66
+  - muta'alliqi — 66, 100
+  - doim ma'lum harf bilan keladigan fe'llar — 66
+  - zoida harflar — 67
+  - zoidaga o'xshash harflar — 67
+  - harfning tushishi — 67
+  - jarr harfi orqali muta'addi — 42
+- **jarr-majrur** — **100**, 30, 45, 66
+  - muta'alliqi — 66, 100
+  - xabar bo'lganda — 30
+  - noib fo'il bo'lganda — 45, 66
+  - mahalli — 70, 100
+- **javob harflari** — **104**, 95
+- **javobdagi fa** → shart javobidagi fa
+- **javoblar (ijobot)** — 108 (Ilova)
+- **javozim (jazm qiluvchilar)** — **85**, 86
+- **jazm** — **8**, 85, 86, 88
+  - belgilari — 9, 85
+  - oxiri illatli fe'lda — 20, 85
+  - talab javobida — 88
+- **jins** → muzakkar va muannas
+- **jinsiy «al»** — 28
+- **jomid fe'l** — **42**, 35, 92
+- **jomid va mushtaq xabar** — 30
+- **juhud lomi** — 84
+- **jumla (gap)** — **99**, 2, 30
+  - ismiya va fe'liya — 29, 43
+  - sug'ro va kubro, zarfiya — 99
+  - xabar jumla — 30
+  - hol jumla — 53
+  - na't jumla — 72
+  - jumla i'robi — 106
+- **jumlalarning mahalli (gaplarning i'rob o'rni)** — 99
+  - mahalli bor jumlalar — 99
+  - nakiradan keyin sifat, ma'rifadan keyin hol — 99
+  - silaning o'rni — 26, 99
+  - shart javobining o'rni — 86, 99
+
+## K
+
+- **kalim** — 2
+- **kalima (so'z)** — **2**, 3
+- **kalima qismlari (so'z turkumlari)** — 3
+- **kalom (gap)** — 2
+  - nimalardan tuziladi — 2
+  - kalom tuzilishining olti yo'li — 2
+- **kasra (i'rob belgisi)** — 8, 9
+  - g'ayri munsarifga kasra qaytishi — 9, 18
+  - jam'i muannas solimning nasbi — 15
+- **kavn 'om va kavn xos** — 100
+- **kashf qiling** — har bob boshida (Kirish, 4-bo'lim)
+- **kesim** → xabar
+- **«kim?», «nima?», «qachon?»** → istifhom
+- **kinoyoti adad (miqdor so'zlari)** — 94
+  - كَمْ istifhomiya — 94
+  - كَمْ xabariya — 94
+  - ikki كَمْ farqi — 94
+  - كَيْتَ وَذَيْتَ — 94
+- **kirish (kitobdan qanday foydalanish)** — Kitob boshida (Kirish)
+- **kitob tuzilishi** — Kirish, 3–4-bo'limlar
+- **kitobni qayerdan boshlash kerak** — Kirish, 11-bo'lim; darajani aniqlash testi
+- **koffa «mo»** — 36, 104
+- **kona va axavotlari** — **33**, 47, 65
+  - ismini raf', xabarini nasb qiladi — 33
+  - o'n uch fe'l va ma'nolari — 33
+  - uch guruh — 33
+  - tasarrufi — 33
+  - xabarining ko'rinishlari — 33
+  - ism va xabar o'rni — 33
+  - tom kona — 33
+  - zoida كَانَ — 33
+  - كَانَ ning tushishi — 33
+  - لَمْ يَكُ — 33
+  - xabardagi zoida bo' — 33, 67
+- **Kufa** → Basra va Kufa
+- **kunya** — 24
+- **ko'p uchraydigan xatolar** — har bobda (Kirish, 4-bo'lim)
+- **ko'plik** → jam'i muzakkar solim; jam'i muannas solim; jam'i taksir
+- **ko'rsatish olmoshi** → ismi ishora
+
+## L
+
+- **lafziy i'rob** — 10
+- **lafziy omil** — **101**, 47
+- **lafziy tavkid** — 75
+- **lafziy va ma'naviy izofa** — **69**, 68
+- **laqab** — 24
+- **laysaga mushabbaha harflar** — 34
+  - «mo» hijoziya va tamimiya — 34
+  - «mo» ning to'rt sharti — 34
+  - «mo» xabaridagi zoida bo' — 34
+  - «lo» laysa kabi — 34
+  - «lota» — 34
+  - «in» nofiya — 34
+- **lo nofiya lil-jins** — 38
+  - amal qilish shartlari — 38
+  - ismining uch turi — 38
+  - mufrad ism mabniy — 38
+  - muzof va shabih bil-muzof — 38
+  - xabari va uning tushishi — 38
+  - «lo» takrorlanganda — 38
+  - ismiga na't va atf — 38
+- **lomlar** — **104**, 36, 60, 84, 85, 89, 97, 100
+  - ta'kid lomi — 36
+  - ibtido lomi — 31, 32
+  - istig'osa lomi — 60
+  - ta'lil lomi va juhud lomi — 84
+  - amr lomi — 85
+  - javob lomi (لَوْ) — 89
+  - qasam lomi — 40, 97
+  - taqviya lomi — 100
+  - uzoqlik lomi (ishora) — 25
+- **lozim va muta'addi fe'l** — 42
+  - muta'addi belgisi — 42
+  - jarr harfi orqali muta'addi — 42
+  - nechta maf'ul oladi — 42
+  - lozimni muta'addi qilish — 42
+- **lug'at** → atamalar lug'ati; so'zlik
+
+## M
+
+- **mabniy (o'zgarmas)** — **11**, 7
+- **mabniyot (o'zgarmas so'zlar)** — 11
+  - doim mabniy ismlar — 11
+  - ba'zan mabniy ismlar (قَبْلُ، بَعْدُ) — 11
+  - mabniy ismlar i'robi iboralari — 106
+  - mabniy so'zning tobe'i — 71
+- **madh va zamm (نِعْمَ va بِئْسَ)** — 92
+  - yashirin fo'il va tamyiz — 92
+  - al-maxsus — 92
+  - حَبَّذَا va لَا حَبَّذَا — 92
+  - سَاءَ va فَعُلَ shaklidagi fe'llar — 92
+- **maf'ul bih (to'ldiruvchi)** — **48**, 46, 65
+  - sarih va g'ayri sarih — 48
+  - ikki maf'ul tartibi — 48
+  - maf'ul bihni nima nasb qiladi — 48
+  - fe'lini tushirish — 48, 62
+  - oldinga o'tishi — 46
+  - munodo: maf'ul bihmi — 56, 65
+- **maf'ul bihga o'xshatilgan (mansub)** — **80**, 48
+- **maf'uli mutlaq (fe'lni kuchaytiruvchi masdar)** — 49
+  - uch maqsad: ta'kid, tur, son — 49
+  - masdar o'rnini bosuvchilar — 49
+  - omili va tartibi — 49
+  - fe'l o'rnida turgan masdar — 49, 77
+  - boshqa mansublardan ajratish — 49
+- **maf'ulun bih** → maf'ul bih
+- **maf'ulun fih** → zarf
+- **maf'ulun li-ajlih (sabab holi)** — 51
+  - ta'lil harfi bilan — 51
+  - boshqa so'zlardan ajratish — 51
+- **maf'ulun ma'ah (birgalik to'ldiruvchisi)** — 52
+  - omili va o'rni — 52
+  - vovdan keyingi ismning to'rt holati — 52
+- **mahalliy i'rob** — **10**, 47, 65, 70
+- **majhul fe'l** — **45**, 41
+  - ikki va uch maf'ulli fe'llarning majhuli — 41, 45
+- **majoziy muannas** → haqiqiy va majoziy muannas
+- **majrur** — **70**, 8
+- **majrurot xulosasi (jarr o'rinlari)** — 70
+- **mamdud** — 19
+  - hamzasi — 19
+  - musannosi — 13, 19
+  - qisqartirish — 19
+- **manqus** — **19**, 10
+  - yo'ning tushishi va qaytishi — 19
+  - taqdiriy i'robi (siql) — 10
+  - musannosi va ko'pligi — 13, 14, 19
+- **mansub** — **65**, 8
+- **mansubot xulosasi (nasb o'rinlari)** — 65
+  - mansub fe'l — 65
+  - bitta so'z: har xil sabab — 65
+- **ma'oni al-huruf (harflarning ma'nolari)** — 104
+  - tahziz, tandim va arz harflari — 104
+  - «mo»ning turlari — 104
+- **maqollar i'robi** — 107
+- **maqsur** — **19**, 10
+  - alifining turlari va tanvini — 19
+  - taqdiriy i'robi (ta'azzur) — 10
+  - musannosi — 13, 19
+- **marfu'** — **47**, 8
+- **marfu'ot xulosasi (raf' o'rinlari)** — 47
+  - marfu' muzori' — 47, 83
+- **ma'rifa (aniq ism)** — 22
+  - nakirani ma'rifaga aylantirish — 22
+- **masdar** — **77**, 3, 49
+  - fe'l kabi ishlashi — 77
+  - muzof, tanvinli, «al»li — 77
+  - fe'l o'rnida turgan masdar — 49, 77
+  - masdar mimiy — 77
+- **masdar amali** → masdar
+- **masdari muavval** — **27**, 43, 45, 48
+  - i'rob o'rni — 27
+  - masdari sarihga aylantirish — 27
+  - fo'il bo'lganda — 43
+  - noib fo'il bo'lganda — 45
+  - maf'ul bih bo'lganda — 48
+- **masdariya harflari** — 27
+  - أَنْ، أَنَّ، كَيْ، مَا، لَوْ — 27
+  - zarfiya مَا — 27
+- **ma'tuf** → atfi nasaq
+- **maxsus uslublar (12-qism)** — 91, 92, 93, 94, 95, 96, 97, 98
+- **«mening» yo'i** → mutakallim yo'i
+- **miqdor so'zlari** → kinoyoti adad
+- **moslashuv** — **12**, 29, 44, 72
+  - fe'l va fo'il — 44
+  - na't va man'ut — 72
+  - siniq ko'plik bilan — 16
+  - musanno bilan — 13
+- **moziy (o'tgan zamon fe'li)** — **5**, 11
+  - binosi — 11
+  - shart so'zidan keyin — 10, 86
+  - ta'kid nuni olmaydi — 90
+- **mubham ism** — 22, 31
+- **mubolag'a siyg'alari** — 79
+- **mubtado (ega)** — **29**, 30, 31, 32, 101
+  - odatda ma'rifa — 29, 31
+  - nakira bilan boshlash — 31
+  - lafzan majrur mubtado — 29, 67
+  - ikki ma'rifadan qaysi biri — 32
+- **mufarrag' istisno** → istisno
+- **mufrad (atamaning ma'nolari)** — 30, 38, 56
+- **muhavval tamyiz** — 54
+- **mujovara (qo'shnichilik jarri)** — 67, 70, 72
+- **mukhtass** → ixtisos
+- **mulhaq (qo'shilgan so'zlar)** — 13, 14, 15
+- **munfasil zamir** — 23
+- **munodo (chaqiriluvchi)** — **56**, 57, 58, 59, 60
+  - mabniy munodo — 56
+  - mansub munodo — 56
+  - «ال»li ismni chaqirish — 56
+  - nido harfini tushirish — 56
+- **munodoning maxsus holatlari** — 58
+  - mutakallim yo'iga muzof munodo — 58
+  - يَا أَبَتِ va يَا أُمَّتِ — 58
+  - يَا ابْنَ أُمِّ — 58
+  - faqat chaqiruvda keladigan so'zlar — 58
+  - hayrat chaqiruvi — 58
+- **munodoning tobe'i** — 57
+- **muqobala tanvini** — 105
+- **mu'rab** — **7**, 11
+- **murakkab sonlar** — 11, 93
+- **musanno (ikkilik)** — **13**, 9
+  - alif va yo bilan i'rob — 13
+  - nunning kasrasi va tushishi — 13
+  - oxiri alif, yo, hamza bo'lgan ism — 13, 19
+  - mulhaq so'zlar — 13
+  - nima musanno qilinmaydi — 13
+- **musavvig' (nakira mubtadoni oqlovchi)** — 31
+- **mustasno** → istisno
+- **mustatir zamir** → yashirin zamir
+- **muta'addi fe'l** — 42
+- **muta'alliq (shibhu jumla bog'lanadigan so'z)** — **100**, 30, 50, 66
+  - qanday topiladi — 100
+  - muta'alliqsiz harflar — 100
+- **mutakallim yo'i (gapiruvchi yo'i)** — **10**, 17, 58, 69
+  - ismga qo'shilsa — 10
+  - munododa — 58
+  - izofada — 69
+- **mutasarrif fe'l** — 42
+- **mutasarrif va g'ayri mutasarrif zarf** — 50
+- **muttasil zamir** — 23
+- **muzakkar va muannas (erkak va ayol jinsi)** — 12
+  - ta'nis belgilari — 12
+  - haqiqiy va majoziy jins — 12
+  - ikki jinsli ismlar — 12
+  - muannaslik tosi va sifatlar — 12
+  - moslashuv uchun asos — 12
+- **muzof va muzof ilayh (izofa qismlari)** — **68**, 69
+- **muzori' (hozirgi-kelasi zamon fe'li)** — **20**, 5, 83
+  - asli mu'rab — 20
+  - qachon mabniy — 11, 20
+  - oxiri sahih muzori'ning uch holati — 20
+  - oxiri illatli muzori' — 20
+  - raf'i — 83
+  - nasbi — 84
+  - jazmi — 85, 86, 88
+  - ta'kid nuni bilan — 90
+- **muzori' raf'i** — 83
+  - nosib va jozimdan xoli — 83
+  - raf' alomatlari — 83
+  - raf' omili — 83, 101
+- **mushtaq xabar** — 30
+
+## N
+
+- **nafy (inkor)** — 96
+  - inkor so'zlari xaritasi — 96
+  - fe'lni inkor qilish — 96
+  - ismiya gapni inkor qilish — 96
+  - «lo»ning ko'p qiyofasi — 96
+  - inkorni kuchaytirish — 67, 96
+- **nahv ilmi** — 1
+  - sarfdan farqi — 1
+  - mavzusi va foydasi — 1
+  - nahv xaritasi — 1
+- **nahy «lo»si (لَا النَّاهِيَةُ)** — 85
+- **nakira (noaniq ism)** — 22
+  - ikki sinov: «ال» va «رُبَّ» — 22
+  - nakira maqsuda — 22, 56
+  - nakira g'ayri maqsuda — 56
+- **nakira bilan ibtido** — 31
+- **nakira va ma'rifa** → nakira; ma'rifa
+- **namunaviy i'roblar (tasvir, e'lon, maktub, suhbat, masal, xabar, bobo hikoyasi, she'r baytlari, maqollar)** — 107
+- **naqadar** → ta'ajjub; madh va zamm
+- **«naqadar ...!»** → ta'ajjub; madh va zamm
+- **nasb** — **8**, 65
+  - belgilari — 9, 65
+- **na't (sifatlovchi)** — **72**, 71
+  - ma'rifa-nakiralikda moslashuv — 72
+  - qanday so'zlar na't bo'ladi — 72
+  - bitta so'z, jumla, shibhu jumla — 72
+  - na'tning kesilishi (qat') — 72
+  - xabar va hol bilan farqi — 53, 72
+  - masdarning na'ti — 77
+- **navosib (muzori'ni nasb qiluvchilar)** — 84
+  - أَنْ، لَنْ، كَيْ، إِذَنْ — 84
+  - yashirin «an»: javozan — 84
+  - yashirin «an»: vujuban — 84
+  - sababiyya fosi va ma'iyya vovi — 84
+- **naz'ul-xofiz (jarr harfining tushishi)** — **67**, 42, 48
+- **nega «al» bilan tanvin birga kelmaydi?** — 4, 72
+- **nega Maryam tanvinsiz?** → g'ayri munsarif
+- **nega oxiri o'zgarmaydi?** → bino; mabniyot
+- **nega so'z oxirida belgi ko'rinmaydi?** → taqdiriy i'rob; mahalliy i'rob
+- **nido (chaqiruv)** — **56**, 4
+- **nido harflari** — 56
+- **«-ning» (qaratqich)** → izofa
+- **noaniq ism** → nakira
+- **noib fo'il** — **45**, 44, 47
+  - fo'ilning hukmlarini oladi — 45
+  - ochiq ism, zamir, masdari muavval — 45
+  - zarf, masdar, jarr-majrur — 45
+  - ikki va uch maf'ulli fe'llarda — 45
+  - ismi maf'ulning noib fo'ili — 29, 79
+- **nom qilib qo'yilgan so'zlar i'robi** — 98
+- **noqis fe'l** → kona va axavotlari
+- **nosixlar (ismiya gapni o'zgartiruvchilar)** — **33**, 47, 65
+  - uch fe'l oilasi va uch harf oilasi — 33
+- **nudba (yig'lab chaqirish)** — 60
+  - mandubning uch shakli — 60
+  - nudba alifi va sakt hosi — 60
+- **nun (i'rob belgisi)** — 9, 13, 14, 21
+- **nun bilan tavkid (fe'lni ta'kid nuni bilan kuchaytirish)** — **90**, 11, 20, 21
+  - qasam javobida vojib — 90
+  - talabdan keyin joiz — 90
+  - shart bilan — 90
+  - fe'l nima bo'ladi — 90
+  - muzori' mabniy bo'ladi — 11, 20
+- **nun niswa** — 7, 11, 20
+
+## O
+
+- **oid (silaga bog'lovchi zamir)** — **26**, 103
+- **omil (amal qiluvchi)** — **7**, 101
+  - lafziy va ma'naviy omil — 47, 101
+  - omillar xaritasi — 101
+  - ko'rinmaydigan, talashilgan va to'silgan omil — 101
+- **omil va ma'mul** — 101
+- **otil (amal qilmaydigan)** — 6, 101
+- **oxiri illatli fe'l** — **20**, 10, 21
+- **oxiri illatli ism** → maqsur; manqus
+
+## Q
+
+- **qahramonlar** → doimiy qahramonlar
+- **qalb fe'llari** — **39**, 40
+  - yaqin fe'llari — 39
+  - amaldan qolishi — 40
+- **qanday i'rob qilinadi?** → i'rob usuli
+- **«qancha?», «necha?»** → kinoyoti adad
+- **qaratqich birikma** → izofa
+- **qasam (qasamyod)** — **97**, 37, 90
+  - qasam harflari — 97
+  - harfsiz qasam iboralari — 97
+  - qasam javobi — 90, 97
+  - qasam va shart uchrashsa — 86, 90, 97
+  - qasamning i'robi — 97
+  - qasam javobi jumlasining o'rni — 99
+- **qasam lomi** — 40, 97
+- **qat' (na'tni kesish)** — 24, 72
+- **qavl** — 2
+- **«qayerda?», «qachon?» (zarf)** → zarf
+- **qaysi so'z oldin keladi?** → so'z tartibi
+- **qism imtihonlari (takrorlash sahifasi va imtihon)** — har qism oxirida, oxirgi bobidan keyin: 1-qism 11, 2-qism 21, 3-qism 28, 4-qism 32, 5-qism 41, 6-qism 47, 7-qism 65, 8-qism 70, 9-qism 76, 10-qism 82, 11-qism 90, 12-qism 98, 13-qism 105, 14-qism 107 (butun kitob bo'yicha); javoblari 108
+- **qiyinlik yulduzchalari (★, ★★, ★★★)** — Kirish, 5-bo'lim
+- **qiyosiy daraja** → ismi tafzil
+
+## R
+
+- **rad' va zajr harfi (كَلَّا)** — 104
+- **raf'** — **8**, 47, 83
+  - belgilari — 9, 47
+  - muzori'ning raf'i — 83
+- **ranglar kaliti** — Kirish, 6-bo'lim
+- **robit (xabar jumlani mubtadoga bog'lovchi)** — **30**, 39
+- **rutba (so'zning asl o'rni)** — 102
+  - rutba mahfuza (qat'iy tartib) — 102
+  - rutba g'ayri mahfuza (erkin tartib) — 102
+
+## S
+
+- **sabab holi** → maf'ulun li-ajlih
+- **sababiy na't** — 72
+- **sababiyya fosi** — 84
+- **sadorat (gap boshida turadigan so'zlar)** — **102**, 40, 63, 94
+- **sakt hosi** — 60, 95, 104
+- **sarf va nahv farqi** — 1
+- **sifat** → na't; vasf mubtado; sifati mushabbaha
+- **sifati mushabbaha** — 80
+  - ma'muli: raf', nasb, jarr — 80
+  - «al» bilan va «al»siz — 80
+  - ismi fo'ildan farqi — 80
+- **sila (mavsul gapi)** — **26**, 99
+  - i'robdan o'rni yo'q — 26, 99
+- **siniq ko'plik** → jam'i taksir
+- **siql (og'irlik)** — 10, 20
+- **sohibul-hol** — 53
+- **son** → adad
+- **son va sanaluvchi** → adad
+- **sukun** — 8, 11
+- **sxema** — har bobda («Sxema» qismi)
+- **so'roq** → istifhom
+- **so'z** → kalima
+- **so'z tartibi** — **102**, 32, 33, 35, 41, 46, 50, 53, 61, 62, 63, 71, 77, 78
+  - mubtado va xabar — 32
+  - kona ismi va xabari — 33
+  - inna xabarining o'rni — 36
+  - fo'il va maf'ul — 46
+  - hol — 53
+  - tamyiz — 54, 102
+  - istisno — 55
+  - tobe'lar — 71, 102
+  - masdar va ismi fo'il bilan — 77, 78
+  - o'zbekchadan farqi — 102
+- **so'z turkumlari** → kalima qismlari
+- **so'zlik (arabcha-o'zbekcha)** — 110 (Ilova)
+
+## T
+
+- **ta'addudi xabar (bir nechta xabar)** — 30
+- **ta'ajjub (hayratlanish)** — 91
+  - مَا أَفْعَلَهُ — 91
+  - أَفْعِلْ بِهِ — 91
+  - qaysi fe'ldan yasaladi — 91
+  - أَشَدَّ، أَكْثَرَ + masdar — 91
+  - o'tgan zamonda — 91
+  - tartib, ajratish va tushirish — 91
+  - tamyiz va hol — 91
+- **ta'azzur** — 10
+- **tafsir harflari** — 104
+- **tafsiriya jumla** — 99
+- **tahzir (ogohlantirish)** — 62
+- **tahziz harflari** — 89, 104
+- **ta'kid** → tavkid; nun bilan tavkid
+- **ta'kid lomi** — 36
+- **takrorlash sahifalari** — har qism oxirida (qism imtihonlari oldidan)
+- **talab (buyruq, nahy, so'roq va boshqalar)** — 88
+  - talab turlari — 88
+  - javobida jazm — 88
+  - yashirin shart — 88
+  - «إِنْ لَا» sinovi — 88
+  - fe'l marfu' qoladigan holat — 88
+  - ismi fe'l bilan — 82, 88
+  - fa bilan nasb — 84, 88
+- **talab javobida jazm** — 88
+- **ta'lil lomi** — 51, 84
+- **ta'liliya jumla** — 99
+- **ta'liq** — **40**, 41
+  - ta'liq qiluvchi so'zlar — 40
+  - muallaq gapning o'rni — 40
+- **tamm va noqis istisno** → istisno
+- **tamyiz (aniqlashtiruvchi)** — **54**, 81, 91, 92, 93, 94
+  - zot tamyizi — 54
+  - nisbat tamyizi (muhavval) — 54
+  - ismi tafzildan keyin — 54, 81
+  - ta'ajjubdan keyin — 54, 91
+  - نِعْمَ bilan — 92
+  - son tamyizi — 93
+  - كَمْ ning tamyizi — 94
+  - holdan farqi — 53, 54
+  - tartibi — 54, 102
+- **tanbih harflari** — **104**, 25
+- **tandim harflari** — 104
+- **tankir tanvini** — 22, 82, 105
+- **tanozu' (ikki omilning talashishi)** — 64
+  - Basra va Kufa yo'li — 64
+  - tanozu' bo'lmaydigan holatlar — 64
+- **tanvin** — **105**, 4
+  - ism alomati — 4
+  - tamkin tanvini — 105
+  - qachon tushadi — 105
+  - tarannum va g'oliy — 4, 105
+  - tanvin olmaydigan ism — 18
+- **taqdim, ta'xir va hazf (ismiya gapda)** — 32
+- **taqdim va ta'xir** → so'z tartibi
+- **taqdiriy i'rob** — **10**, 47, 65, 70
+- **taqviya lomi** — 100
+- **tarxim (chaqiruvda qisqartirish)** — 59
+- **tasarruf** — 33, 42
+- **tavahhum** — 67, 70
+- **tavkid (ta'kidlovchi)** — **75**, 71
+  - ma'naviy tavkid — 75
+  - نَفْسٌ va عَيْنٌ — 75
+  - كُلٌّ، جَمِيعٌ، عَامَّةٌ — 75
+  - كِلَا va كِلْتَا — 75
+  - zamirni ta'kidlash — 75
+  - na't bilan farqi — 75
+- **ta'xir** → so'z tartibi
+- **tobe' (ergashuvchi so'z)** — **71**, 47, 57, 65, 70
+  - tobe' va matbu' — 71
+  - matbu'dan nimani oladi — 71
+  - mabniy so'zning tobe'i — 71
+- **tobe'lar (9-qism)** — 71, 72, 73, 74, 75, 76
+- **tom fe'l** — 33, 35
+- **tovush so'zlari** → asmo' al-asvot
+
+## U
+
+- **umda (gapning asosiy qismi)** — 106
+- **uch maf'ulli fe'llar** → a'lama va aro
+- **«uchun» (sabab)** — 27, 51, 84
+
+## V
+
+- **vasf mubtado** — **29**, 79
+- **viqoya nuni** — **23**, 21, 82
+- **vov (atf, hol, ma'iyya, qasam)** — 52, 53, 73, 84, 97, 99
+
+## X
+
+- **xabar (kesim)** — **29**, 30, 32
+  - mubtadoga moslashuvi — 29
+  - mufrad: jomid va mushtaq — 30
+  - jumla xabar va robit — 30
+  - shibhu jumla xabar — 30
+  - oldinga o'tishi — 32
+  - kona xabari — 33
+  - inna xabari — 36
+- **xabar turlari** — 30
+- **xafz** — 8
+- **xatolar** → ko'p uchraydigan xatolar
+- **xitob kofi** — 25
+- **xulosa jadvallari** — 47, 65, 70
+
+## Y
+
+- **yashirin «an»** — 84
+- **yashirin zamir (mustatir)** — 23
+- **yangi so'zlar** — har bob oxirida; jamlanmasi 110 (Ilova)
+- **yengil nun** — 90
+- **yo (i'rob belgisi)** — 9, 13, 14
+- **«yoki» (أَوْ، أَمْ)** — 73
+- **yordamchi so'z** → harf
+- **yutuqlar jadvali** — Kirish, 12-bo'lim
+
+## Z
+
+- **zamir (olmosh)** — 23
+  - ko'rinadigan va yashirin — 23
+  - muttasil zamirlar — 23
+  - munfasil zamirlar — 23
+  - yashirin zamir: vujuban va javozan — 23
+  - qachon muttasil, qachon munfasil — 23
+  - ikki zamir tartibi — 23
+  - zamirning qaytish o'rni — 23
+  - zamirga atf — 73
+  - zamirni ta'kidlash — 75
+  - zamirni chaqirish — 56
+  - zamirdan badal — 76
+- **zann fe'llari** — 39
+- **zanna va axavotlari** — **39**, 40, 47, 65
+  - yaqin fe'llari — 39
+  - aylantirish fe'llari — 39
+  - ikkinchi maf'ul — 39
+  - ilg'o va ta'liq — 40
+- **zarf (maf'ulun fih)** — **50**, 30, 100
+  - «fi» sinovi — 50
+  - zamon zarfi — 50
+  - makon zarfi — 50
+  - mutasarrif va g'ayri mutasarrif — 50
+  - mabniy zarflar — 11, 50
+  - zarf o'rnini bosuvchilar — 50
+  - omili va muta'alliqi — 50, 100
+  - xabar bo'lganda — 30
+  - noib fo'il bo'lganda — 45
+- **zoida (ortiqcha so'zlar)** — 28, 33, 67
+  - zoida «al» — 28
+  - zoida كَانَ — 33
+  - zoida بِـ (xabarda) — 33, 34, 35, 67
+- **zoida jarr harflari** — 67
+  - zoida مِنْ — 67
+  - zoida بِـ — 67
+  - zoida لِـ va كَـ — 67
+  - i'rob qilish — 67
+  - inkorni kuchaytiradi — 96
+
+## O'
+
+- **o'rin** → zarf; mahalliy i'rob
+- **o'zbekcha bilan solishtiring** — har bobda; so'z tartibi farqi uchun 102
+- **o'zgarmas so'zlar** → mabniyot
+- **«o'zi» (نَفْسٌ)** → tavkid
+- **o'zingizni tekshiring** — har bob oxirida
+
+## G'
+
+- **g'alat, nisyon, izrob badali** — 76
+- **g'ayri jozim shart adotlari** — 89
+  - لَوْلَا va لَوْمَا — 89
+  - لَمَّا va كُلَّمَا — 89
+- **g'ayri munsarif (tanvin olmaydigan ism)** — **18**, 9, 16, 24
+  - kasra qachon qaytadi — 18
+  - bitta sabab yetadigan ismlar — 18
+  - alam va ikkinchi sabab — 18
+  - sifat va ikkinchi sabab — 18
+  - fe'l vazni — 18
+  - so'zni tekshirish tartibi — 18
+  - siniq ko'pliklar — 16
+  - manqus g'ayri munsarif — 19
+
+## Sh
+
+- **shabih bil-muzof** — 38, 56
+- **shart javobidagi fa** — 87
+  - qachon فَـ kerak — 87
+  - فَـ ixtiyoriy bo'lgan javob — 87
+  - فَـ o'rnida fujoiya إِذَا — 87
+- **shart va jazo (shart gap)** — 86
+  - adot, shart fe'li, javob — 86
+  - shart adotlari — 86
+  - moziy va muzori' bilan to'rt holat — 86
+  - shart ismlarining i'robi — 86
+  - javob yoki shartning tushishi — 86
+  - shart va qasam birga kelsa — 86, 90, 97
+  - jazm qilmaydigan shart adotlari — 89
+- **she'r i'robi** — 107
+- **shibhu jumla (jarr-majrur va zarf)** — **100**, 30
+  - xabar bo'lganda — 30
+  - ta'alluqi — 100
+  - nakira mubtadodan oldin — 31
+- **shuru' fe'llari** — 35
+
+## Ch
+
+- **chaqiruv** → munodo
+- **chiqarib qo'yish** → istisno
+
+## Arabcha so'z va harflar
+
+- **أَ (so'roq hamzasi)** — **95**, 38, 73, 85
+- **أَبٌ، أَخٌ، حَمٌ، فُو، ذُو** — 17
+- **يَا أَبَتِ** — 58
+- **ابْن (ism orasida)** — 56, 57, 105
+- **أَجَلْ** — 104
+- **أَجْمَعُ** — 75
+- **أَخَذَ (shuru' fe'li)** — 35
+- **إِذْ** — 69, 105
+- **إِذَا** — **89**, 32, 37, 86, 87
+- **إِذْمَا** — 86
+- **إِذَنْ** — **84**, 105
+- **أَرَى** — **41**, 39
+- **أَشَدُّ va أَكْثَرُ (yordamchi so'z)** — 81, 91
+- **أَعْلَمَ** — 41
+- **أَلْ** → «al» (Lotin qismida)
+- **أَلَا** — 38, 104
+- **إِلَّا** — **55**, 23, 32, 44, 46
+- **اللّٰهُمَّ** — 56, 57
+- **أَلَمْ، أَلَمَّا** — 85
+- **أَمْ** — **73**, 95
+- **أَمَّا** — **89**, 46
+- **أَمَا** — 104
+- **أَمْسِ** — 11, 50
+- **آمِينَ** — 82
+- **أَنْ** — **27**, 35, 67, 84, 104
+- **أَنَّ** — **37**, 27, 36
+- **إِنَّ** — **36**, 37
+- **إِنْ** — **86**, 34, 36, 96
+  - shart harfi — 86
+  - nofiya — 34, 96
+  - yengillashtirilgan إِنَّ — 36
+- **إِنَّمَا** — 36
+- **أَنَّى** — 86
+- **أَوْ** — **73**, 84
+- **أَوْشَكَ** — 35
+- **أَيٌّ** — 26, 69, 86, 95, 98
+- **أَيْ (tafsir harfi)** — 104
+- **إِيَّا (إِيَّاكَ)** — **62**, 23
+- **أَيَّانَ** — 86
+- **أَيْنَ** — 86, 95
+- **أَيُّهَا، أَيَّتُهَا** — **56**, 57, 61
+- **بِـ** — **66**, 67, 91, 97
+- **بَعْدُ، قَبْلُ** — 11, 69
+- **بَلْ** — **73**, 34
+- **بَلْهَ** — 82
+- **بَلَى** — 95, 104
+- **بِئْسَ** — 92
+- **تَـ (qasam harfi)** — 97
+- **تَعَالَ** — 5
+- **ثَمَّ** — 25
+- **ثُمَّ** — 73
+- **جَعَلَ** — 35, 39
+- **جَيْرِ** — 104
+- **حَاشَا** — 55
+- **حَبَّذَا، لَا حَبَّذَا** — 92
+- **حَتَّى** — 37, 66, 73, 84
+- **حَرَى** — 35
+- **حَيْثُ** — 11, 69
+- **حَيْثُمَا** — 86
+- **خَلَا** — 55
+- **ذَا** — 25, 26
+- **ذُو** — 17, 26
+- **رُبَّ** — 22, 66, 67, 87, 100
+- **رُوَيْدَ** — 82
+- **زَالَ (مَا زَالَ)** — 33
+- **سَـ، سَوْفَ** — 104
+- **سَاءَ** — 92
+- **سِوَى** — 55
+- **صَارَ** — 33
+- **صَهْ** — 5, 82
+- **طَفِقَ** — 35
+- **ظَنَّ** — **39**, 40
+- **عَدَا** — 55
+- **عَسَى** — 35
+- **عَلَى** — 66
+- **عَنْ** — 66
+- **عِنْدَ** — 50
+- **غَيْرُ** — **55**, 29, 96
+- **فَـ** — 73, 84, 87
+- **فِي** — 66
+- **قَدْ** — **104**, 53, 83
+- **قَطُّ** — 50
+- **كَـ** — 66, 67
+- **كَادَ** — 35
+- **كَأَنَّ** — 36
+- **كَانَ** — 33
+- **كَأَيِّنْ** — 94
+- **كَذَا** — 94
+- **كُلٌّ** — 75
+- **كَلَّا** — 104
+- **كِلَا، كِلْتَا** — 13, 69, 75
+- **كُلَّمَا** — 89
+- **كَمْ** — **94**, 11, 31, 95
+- **كَيْ** — **84**, 27
+- **كَيْفَ** — 29, 95
+- **كَيْفَمَا** — 86
+- **لِـ (lom)** — 36, 60, 66, 84, 85, 104
+- **لَا** — **38**, 34, 73, 85, 96
+  - nofiya lil-jins — 38
+  - laysa kabi — 34
+  - nahy «lo»si — 85
+  - atf harfi — 73
+  - turlari bir jadvalda — 38, 96
+- **لَا جَرَمَ** — 37
+- **لَاتَ** — 34, 96
+- **لَدُنْ** — 23
+- **لَعَلَّ** — 36, 67
+- **لَعَمْرُ** — 97
+- **لٰكِنْ** — 34, 73
+- **لٰكِنَّ** — 36
+- **يَا لَلْعَجَبِ** — 58, 60
+- **لَمْ** — **85**, 8
+- **لَمَّا** — **85**, 69, 89
+- **لَنْ** — **84**, 96
+- **لَوْ** — **89**, 27, 37
+- **لَوْلَا** — **89**, 32
+- **لَوْمَا** — 89
+- **لَيْتَ** — 36
+- **لَيْسَ** — **33**, 34, 55, 73
+- **مَا** — **104**, 26, 27, 34, 36, 91, 92, 95
+  - hijoziya — 34
+  - masdariya va zarfiya — 27
+  - mavsul — 26
+  - ta'ajjub — 91
+  - so'roq — 95
+  - koffa — 36
+  - نِعْمَ dan keyin — 92
+- **مَا دَامَ** — 33
+- **مَاذَا** — 95
+- **مَتَى** — 67, 86, 95
+- **مُذْ، مُنْذُ** — 11, 66
+- **مَعَ** — 52
+- **مِنْ** — **66**, 54, 67, 81
+- **مَنْ** — 11, 26, 86, 95, 98
+- **مَهْمَا** — 86
+- **نَعَمْ** — 95, 104
+- **نِعْمَ** — 92
+- **نَفْسٌ، عَيْنٌ** — 75
+- **هَا (tanbih)** — 25, 104
+- **هَبْ** — 39, 40
+- **هَلْ** — **95**, 104
+- **هَلُمَّ** — 82
+- **هُنَا، هُنَاكَ، هُنَالِكَ** — 25
+- **هَيْهَاتَ** — 82
+- **وَ** — **73**, 52, 53, 84, 97
+- **وَا (nudba harfi)** — 60
+- **يَا** — **56**, 60

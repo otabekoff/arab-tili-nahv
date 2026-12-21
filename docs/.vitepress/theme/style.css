@@ -1,0 +1,45 @@
+/* Case colours from the printed book */
+:root {
+  --nahv-raf: #1d5fd6;
+  --nahv-nasb: #d22f2f;
+  --nahv-jarr: #1f8a3a;
+  --nahv-jazm: #7b3fc4;
+  --nahv-mab: #6b7280;
+}
+.dark {
+  --nahv-raf: #6ea2ff;
+  --nahv-nasb: #ff7a7a;
+  --nahv-jarr: #5fd07d;
+  --nahv-jazm: #b48cff;
+  --nahv-mab: #a3a9b5;
+}
+.vp-doc .case { font-weight: 600; }
+.vp-doc .case.raf { color: var(--nahv-raf); }
+.vp-doc .case.nasb { color: var(--nahv-nasb); }
+.vp-doc .case.jarr { color: var(--nahv-jarr); }
+.vp-doc .case.jazm { color: var(--nahv-jazm); }
+.vp-doc .case.mab { color: var(--nahv-mab); }
+
+/* Arabic text: Amiri, a little larger, kept right-to-left inside Uzbek lines */
+.ar {
+  font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+  font-size: 1.25em;
+  line-height: 1.6;
+  unicode-bidi: isolate;
+  direction: rtl;
+}
+.vp-doc h1 .ar, .vp-doc h2 .ar, .vp-doc h3 .ar { font-size: 1.1em; }
+.vp-doc table td, .vp-doc table th { unicode-bidi: plaintext; }
+
+/* Open points for the teacher */
+.vp-doc .tekshir {
+  display: inline;
+  background: var(--vp-c-warning-soft);
+  border: 1px solid var(--vp-c-warning-2);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 0.92em;
+}
+
+/* Mermaid diagrams centred and scrollable on phones */
+.vp-doc .mermaid { overflow-x: auto; text-align: center; }

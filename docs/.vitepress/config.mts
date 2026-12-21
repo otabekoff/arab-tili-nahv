@@ -1,0 +1,49 @@
+import { defineConfig } from 'vitepress'
+import { withMermaid } from 'vitepress-plugin-mermaid'
+import arabicPlugin from './arabic.mjs'
+import sidebar from './sidebar.json'
+
+// Hosting is not chosen yet. For a sub-folder host (for example GitHub Pages
+// at /repo-name/), set `base` to that folder name with slashes on both sides.
+export default withMermaid(defineConfig({
+  lang: 'uz-Latn',
+  title: 'Arab tili grammatikasi: Nahv',
+  description: "Arab tili nahvi o'zbek tilida. Muallif: Otabek Sadiridinov",
+  base: '/arab-tili-nahv/',
+  cleanUrls: true,
+  lastUpdated: false,
+  ignoreDeadLinks: true,
+  markdown: {
+    config: md => { md.use(arabicPlugin) }
+  },
+  themeConfig: {
+    nav: [
+      { text: 'Kirish', link: '/kirish' },
+      { text: 'Test', link: '/kirish-testi' },
+      { text: 'Ilova', link: '/ilova/' },
+      { text: "Tekshiruv ro'yxati", link: '/tekshiruv' }
+    ],
+    sidebar,
+    outline: { level: [2, 3], label: 'Shu sahifada' },
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: { buttonText: 'Qidirish', buttonAriaLabel: 'Qidirish' },
+          modal: {
+            noResultsText: 'Hech narsa topilmadi',
+            resetButtonTitle: 'Tozalash',
+            footer: { selectText: 'tanlash', navigateText: "o'tish", closeText: 'yopish' }
+          }
+        }
+      }
+    },
+    docFooter: { prev: 'Oldingi', next: 'Keyingi' },
+    sidebarMenuLabel: 'Mundarija',
+    returnToTopLabel: 'Tepaga',
+    darkModeSwitchLabel: 'Mavzu',
+    footer: { message: 'Arab tili grammatikasi: Nahv', copyright: '© Otabek Sadiridinov' }
+  },
+  mermaid: {},
+  mermaidPlugin: { class: 'mermaid' }
+}))
