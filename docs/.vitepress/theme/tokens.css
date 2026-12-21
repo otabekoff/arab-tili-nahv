@@ -1,0 +1,150 @@
+/* Daftar tokens for the nahv website.
+   Source: the Daftar design system (paper and night themes).
+   Two changes for this book: blue, red, green and purple are kept for the
+   four cases, so no callout uses them, and "rule" blocks are neutral. */
+
+:root {
+  /* grounds */
+  --d-bg: #f4f3ef;            /* desk: navbar, sidebar, gutters */
+  --d-surface: #fdfcfa;       /* the page sheet */
+  --d-surface-raised: #ffffff;/* menus, search, dialogs */
+  --d-surface-sunken: #efede7;/* table heads, inputs */
+
+  /* text */
+  --d-fg: #1b1a17;
+  --d-fg-muted: #5c5952;
+  --d-fg-subtle: #837f76;
+
+  /* lines */
+  --d-border: #e4e1d9;
+  --d-border-strong: #8b867c;
+
+  /* brand: walnut. Only "you are here" and "do this" */
+  --d-brand: #6e4a2e;
+  --d-brand-hover: #573821;
+  --d-brand-soft: #f2e9e0;
+  --d-on-brand: #ffffff;
+
+  /* teal: learning aids (compare with Uzbek, discover) */
+  --d-secondary: #1b6a60;
+  --d-secondary-soft: #e1efeb;
+
+  /* orange: common mistakes */
+  --d-warning: #a34f00;
+  --d-warning-soft: #fbeedc;
+
+  --d-hl-yellow: #fbe8a3;
+
+  /* the four cases, as in the printed book */
+  --d-raf: #1d5fd6;
+  --d-nasb: #c62f2f;
+  --d-jarr: #1c7a34;
+  --d-jazm: #7b3fc4;
+  --d-mabniy: #6b6760;
+
+  /* type */
+  --d-font-serif: 'Literata Variable', Literata, 'Iowan Old Style', Georgia, serif;
+  --d-font-sans: 'Onest Variable', Onest, 'Segoe UI', system-ui, sans-serif;
+  --d-font-arabic: 'Noto Naskh Arabic Variable', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+
+  /* spacing: 30px is one reading line */
+  --d-space-1: 4px;
+  --d-space-2: 8px;
+  --d-space-3: 12px;
+  --d-space-4: 16px;
+  --d-space-5: 24px;
+  --d-line: 30px;
+  --d-space-7: 48px;
+  --d-space-8: 64px;
+
+  /* radius: small things small, the sheet largest */
+  --d-radius-xs: 3px;
+  --d-radius-sm: 6px;
+  --d-radius-md: 10px;
+  --d-radius-lg: 16px;
+
+  --d-shadow-sheet: 0 1px 2px rgba(40, 34, 24, 0.05), 0 0 0 1px rgba(40, 34, 24, 0.04);
+  --d-shadow-pop: 0 2px 6px rgba(40, 34, 24, 0.08), 0 18px 40px -12px rgba(40, 34, 24, 0.24);
+
+  --d-measure: 68ch;
+  --d-fast: 120ms;
+}
+
+.dark {
+  --d-bg: #0f0f0e;
+  --d-surface: #181816;
+  --d-surface-raised: #21211e;
+  --d-surface-sunken: #131312;
+  --d-fg: #e9e7e2;
+  --d-fg-muted: #a5a29b;
+  --d-fg-subtle: #75726b;
+  --d-border: #2a2a27;
+  --d-border-strong: #6d6a64;
+  --d-brand: #d8b08a;
+  --d-brand-hover: #e7c7a6;
+  --d-brand-soft: #33261b;
+  --d-on-brand: #22160c;
+  --d-secondary: #79cdbf;
+  --d-secondary-soft: #16302b;
+  --d-warning: #ffa75e;
+  --d-warning-soft: #2a1f12;
+  --d-hl-yellow: #4f4317;
+  --d-raf: #7fa9ff;
+  --d-nasb: #ff8c80;
+  --d-jarr: #6fd08b;
+  --d-jazm: #bd9bff;
+  --d-mabniy: #a3a09a;
+  --d-shadow-sheet: 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --d-shadow-pop: 0 2px 6px rgba(0, 0, 0, 0.5), 0 18px 40px -12px rgba(0, 0, 0, 0.8);
+}
+
+/* VitePress variables, pointed at the tokens */
+:root, .dark {
+  --vp-c-bg: var(--d-bg);
+  --vp-c-bg-alt: var(--d-bg);
+  --vp-c-bg-elv: var(--d-surface-raised);
+  --vp-c-bg-soft: var(--d-surface-sunken);
+
+  --vp-c-text-1: var(--d-fg);
+  --vp-c-text-2: var(--d-fg-muted);
+  --vp-c-text-3: var(--d-fg-subtle);
+
+  --vp-c-divider: var(--d-border);
+  --vp-c-border: var(--d-border-strong);
+  --vp-c-gutter: var(--d-border);
+
+  --vp-c-brand-1: var(--d-brand);
+  --vp-c-brand-2: var(--d-brand-hover);
+  --vp-c-brand-3: var(--d-brand);
+  --vp-c-brand-soft: var(--d-brand-soft);
+
+  --vp-c-default-soft: var(--d-surface-sunken);
+
+  --vp-font-family-base: var(--d-font-sans);
+  --vp-font-family-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --vp-nav-bg-color: var(--d-bg);
+  --vp-sidebar-bg-color: var(--d-bg);
+  --vp-local-nav-bg-color: var(--d-bg);
+
+  --vp-button-brand-bg: var(--d-brand);
+  --vp-button-brand-border: var(--d-brand);
+  --vp-button-brand-text: var(--d-on-brand);
+  --vp-button-brand-hover-bg: var(--d-brand-hover);
+  --vp-button-brand-hover-border: var(--d-brand-hover);
+  --vp-button-brand-hover-text: var(--d-on-brand);
+  --vp-button-brand-active-bg: var(--d-brand-hover);
+  --vp-button-alt-bg: var(--d-surface);
+  --vp-button-alt-border: var(--d-border-strong);
+  --vp-button-alt-text: var(--d-fg);
+  --vp-button-alt-hover-bg: var(--d-surface-sunken);
+  --vp-button-alt-hover-border: var(--d-border-strong);
+  --vp-button-alt-hover-text: var(--d-fg);
+
+  --vp-custom-block-warning-bg: transparent;
+  --vp-custom-block-warning-border: var(--d-border-strong);
+  --vp-custom-block-warning-text: var(--d-fg);
+
+  --vp-home-hero-name-color: var(--d-fg);
+  --vp-layout-max-width: 1520px;
+}

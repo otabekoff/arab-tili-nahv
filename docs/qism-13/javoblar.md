@@ -83,7 +83,7 @@ Bu sahifada shu qismdagi boblar mashqlari va qism imtihonining javoblari bor. Ja
 - لَا تُصَدِّقْهُ — ibtidoiya; فَهٰذِهِ إِشَاعَةٌ زَائِفَةٌ — ta'liliya, o'rni yo'q.
 - كَيْفَ عَرَفْتَ — ibtidoiya.
 - سَأَلْتُ الأُسْتَاذَ سَعِيدًا — ibtidoiya; رَأَيْتُ المَنْشُورَ — حِينَ ga muzof ilayh, mahallan majrur; فَقَالَ — ibtidoiyaga ma'tuf, o'rni yo'q; الدُّرُوسُ مُسْتَمِرَّةٌ — maqulul-qavl, mahallan mansub.
-- لَوْ لَمْ تَسْأَلْهُ لَبَقِينَا فِي البَيْتِ — butun gap ibtidoiya; لَبَقِينَا فِي البَيْتِ — لَوْ ning javobi, o'rni yo'q. لَمْ تَسْأَلْهُ — لَوْ ning shart jumlasi <span class="tekshir">⚠ Tekshirish kerak: harf bo'lgan shart adotidan keyingi shart jumlasining mahalli manbalarimizda alohida aytilmagan; 89-bob لَمَّا ning shart jumlasini «i'robdan o'rni yo'q» deb i'rob qilgan — [o'qituvchi ro'yxatida №58](/tekshiruv#tk-58)</span>.
+- لَوْ لَمْ تَسْأَلْهُ لَبَقِينَا فِي البَيْتِ — butun gap ibtidoiya; لَبَقِينَا فِي البَيْتِ — لَوْ ning javobi, o'rni yo'q. لَمْ تَسْأَلْهُ — لَوْ ning shart jumlasi <span class="tekshir">Tekshirish kerak: harf bo'lgan shart adotidan keyingi shart jumlasining mahalli manbalarimizda alohida aytilmagan; 89-bob لَمَّا ning shart jumlasini «i'robdan o'rni yo'q» deb i'rob qilgan — [o'qituvchi ro'yxatida №58](/tekshiruv#tk-58)</span>.
 
 #### O'zingizni tekshiring
 

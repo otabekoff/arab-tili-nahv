@@ -24,3 +24,14 @@ npm run docs:preview  # tayyor saytni ko'rish
 - `docs/.vitepress/arabic.mjs` — arabcha matnni Amiri shriftida, o'ngdan chapga ko'rsatadi va i'rob so'zlarini rang bilan belgilaydi (raf' ko'k, nasb qizil, jarr yashil, jazm binafsha, mabniy kulrang)
 
 Boblardagi «Tekshirish kerak» belgilari va bob boshidagi sariq quti tekshiruv ro'yxatidagi tegishli bandga olib boradi.
+
+## Dizayn (Daftar)
+
+Sayt Daftar dizayn tizimida: yong'oq rangi (brend), Literata (o'qish matni), Onest (tugmalar, menyu), Noto Naskh Arabic (arabcha).
+
+- `docs/.vitepress/theme/tokens.css` — ranglar, shriftlar, oraliqlar, burchaklar (kunduzgi va tungi rejim)
+- `docs/.vitepress/theme/style.css` — komponentlar: sahifa varag'i, xato qutisi, o'zbekcha solishtirish, manba iqtiboslari, o'qituvchi tekshiruvi, jadvallar, mashq bloklari, qiyinlik nuqtalari, bosh sahifa
+- `docs/.vitepress/components.mjs` — kitobdagi takrorlanuvchi bloklarga (Ko'p uchraydigan xato, O'zbekcha bilan solishtiring, Mashq, Kashf qiling va h.k.) klass beradi
+- `docs/public/logo.svg`, `logo-dark.svg`, `favicon.svg` — logo: kvadrat ichidagi «ن», nuqtasi ramka chizig'ida
+
+Ranglar qoidasi: ko'k, qizil, yashil va binafsha faqat to'rt holat (raf', nasb, jarr, jazm) uchun; to'q sariq faqat ko'p uchraydigan xatolar uchun; yong'oq rangi faqat «siz shu yerdasiz» va asosiy tugma uchun.
