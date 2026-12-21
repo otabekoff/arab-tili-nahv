@@ -1,5 +1,5 @@
 // markdown-it plugin: gives the book's recurring blocks their own classes,
-// so the theme can draw them as Daftar components. It changes no text
+// so the theme can draw them as components. It changes no text
 // except the label colon of a callout and the difficulty stars.
 const AR = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/g
 const LAT = /[A-Za-z\u00C0-\u024F]/g
@@ -49,6 +49,26 @@ export default function componentsPlugin(md) {
         const inl = toks[i + 1]
         if (!inl || inl.type !== 'inline') continue
         const text = inl.content.trim()
+        // a chapter title "Uzbek name ARABIC NAME" or "Uzbek name (ARABIC NAME)":
+        // the Arabic name goes on its own line, without brackets
+        if (t.tag === 'h1' && inl.children) {
+          const kids = inl.children
+          let end = kids.findIndex(c => c.type === 'link_open' && /header-anchor/.test(c.attrGet('class') || ''))
+          if (end < 0) end = kids.length
+          let k = end - 1
+          while (k >= 0 && kids[k].type === 'text' && /^[\s)]*$/.test(kids[k].content)) k--
+          const last = kids[k]
+          if (last && last.type === 'html_inline' && last.content.startsWith('<span class="ar"') && k > 0) {
+            const tail = kids.slice(k + 1, end).map(c => c.content || '').join('')
+            const prev = kids[k - 1]
+            const wrapped = prev.type === 'text' && /\(\s*$/.test(prev.content)
+            kids.splice(k + 1, end - k - 1)
+            last.content = last.content.replace('<span class="ar"', '<span class="ar h1-ar"')
+            // a closing bracket that belongs to the Arabic stays inside it
+            if (!wrapped && tail.includes(')')) last.content = last.content.replace(/<\/span>$/, ')</span>')
+            if (prev.type === 'text') prev.content = prev.content.replace(wrapped ? /\s*\(\s*$/ : /\s+$/, '')
+          }
+        }
         if (t.tag === 'h3') {
           const hit = H3.find(([re]) => re.test(text))
           if (hit) t.attrJoin('class', hit[1])
@@ -100,10 +120,78 @@ export default function componentsPlugin(md) {
         }
       }
 
+      // a paragraph that is only Arabic reads right to left
+      if (t.type === 'paragraph_open' && !t.hidden) {
+        const inl = toks[i + 1]
+        if (inl && inl.type === 'inline' && arabicOnly(inl.content)) {
+          t.attrJoin('class', 'p-ar')
+          t.attrSet('dir', 'rtl')
+          t.attrSet('lang', 'ar')
+        }
+      }
+
+      // a list of example sentences "ARABIC. — Uzbek translation":
+      // drawn as two columns, Arabic on the right, translation on the left
+      if (t.type === 'bullet_list_open' || t.type === 'ordered_list_open') {
+        const close = t.type.replace('_open', '_close')
+        let depth = 0, items = [], j = i
+        for (; j < toks.length; j++) {
+          const x = toks[j]
+          if (x.type === t.type) depth++
+          if (x.type === close && --depth === 0) break
+          if (depth === 1 && x.type === 'list_item_open') items.push(j)
+        }
+        const ex = items.map(li => {
+          const inl = toks.slice(li, j).find(x => x.type === 'inline')
+          const kids = (inl && inl.children) || []
+          const f = firstReal(kids)
+          if (!kids[f] || kids[f].type !== 'html_inline' || !kids[f].content.startsWith('<span class="ar"')) return null
+          // the Arabic part runs until the first " — " in a text token; no Latin letters before it
+          for (let q = f; q < kids.length; q++) {
+            const c = kids[q]
+            if (c.type === 'text') {
+              const m = c.content.match(/\s+[—–]\s+/)
+              const before = m ? c.content.slice(0, m.index) : c.content
+              if (/[A-Za-z]/.test(before)) return null
+              if (m) return { inl, f, q, m }
+            } else if (c.type !== 'html_inline') return null
+          }
+          return null
+        })
+        if (items.length > 1 && ex.every(Boolean)) {
+          t.attrJoin('class', 'list-ex')
+          ex.forEach(({ inl, f, q, m }) => {
+            const kids = inl.children
+            const c = kids[q]
+            const head = new state.Token('text', '', 0); head.content = c.content.slice(0, m.index)
+            c.content = c.content.slice(m.index + m[0].length)
+            const oa = new state.Token('html_inline', '', 0); oa.content = '<span class="ex-ar" dir="rtl" lang="ar">'
+            const ca = new state.Token('html_inline', '', 0); ca.content = '</span><span class="ex-tr">'
+            const ct = new state.Token('html_inline', '', 0); ct.content = '</span>'
+            kids.splice(q, 0, head, ca)
+            kids.splice(f, 0, oa)
+            kids.push(ct)
+          })
+        }
+      }
+
+      // a table column that holds only Arabic: its heading goes right too
+      if (t.type === 'table_open') {
+        let j = i, row = [], rows = [], heads = []
+        for (; j < toks.length && toks[j].type !== 'table_close'; j++) {
+          const x = toks[j]
+          if (x.type === 'th_open') heads.push(x)
+          if (x.type === 'tr_open') row = []
+          if (x.type === 'td_open') row.push(toks[j + 1] && arabicOnly(toks[j + 1].content || ''))
+          if (x.type === 'tr_close' && row.length) rows.push(row)
+        }
+        heads.forEach((h, c) => { if (rows.length && rows.every(r => r[c])) h.attrJoin('class', 'ar-head') })
+      }
+
       // table cells that hold only Arabic
       if (t.type === 'td_open') {
         const inl = toks[i + 1]
-        if (inl && inl.type === 'inline' && arabicOnly(inl.content)) t.attrJoin('class', 'ar-cell')
+        if (inl && inl.type === 'inline' && arabicOnly(inl.content)) t.attrJoin('class', inl.content.trim().length > 28 ? 'ar-cell ar-long' : 'ar-cell')
       }
     }
   })

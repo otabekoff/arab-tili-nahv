@@ -25,6 +25,9 @@ function split(text) {
   arRun.lastIndex = 0
   while ((m = arRun.exec(text))) {
     let a = m.index, b = a + m[0].length
+    // an Arabic sentence at the start of a line keeps its own full stop,
+    // so the dot is drawn at the Arabic end (left), not before the dash
+    if (!text.slice(0, a).trim() && /^[.!:]/.test(text.slice(b))) b++
     if (a > 0 && b < text.length && text[a - 1] === '\u00ab' && text[b] === '\u00bb') { a--; b++ }
     toks.push([a, b, 'ar'])
   }

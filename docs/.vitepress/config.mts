@@ -16,7 +16,7 @@ export default withMermaid(defineConfig({
   ignoreDeadLinks: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/arab-tili-nahv/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#f4f3ef' }]
+    ['meta', { name: 'theme-color', content: '#ffffff' }]
   ],
   markdown: {
     config: md => { md.use(arabicPlugin); md.use(componentsPlugin) }
@@ -51,22 +51,6 @@ export default withMermaid(defineConfig({
     darkModeSwitchLabel: 'Mavzu',
     footer: { message: 'Arab tili grammatikasi: Nahv', copyright: '© Otabek Sadiridinov' }
   },
-  mermaid: {
-    theme: 'base',
-    themeVariables: {
-      fontFamily: "'Onest Variable', Onest, system-ui, sans-serif",
-      fontSize: '14px',
-      primaryColor: '#fdfcfa',
-      primaryBorderColor: '#8b867c',
-      primaryTextColor: '#1b1a17',
-      secondaryColor: '#f2e9e0',
-      tertiaryColor: '#efede7',
-      lineColor: '#8b867c',
-      textColor: '#1b1a17',
-      edgeLabelBackground: '#fdfcfa',
-      clusterBkg: '#f4f3ef',
-      clusterBorder: '#e4e1d9'
-    }
-  },
+  mermaid: {},
   mermaidPlugin: { class: 'mermaid' }
 }))

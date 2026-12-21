@@ -1,8 +1,15 @@
 import DefaultTheme from 'vitepress/theme'
 import '@fontsource-variable/onest/wght.css'
-import '@fontsource-variable/noto-naskh-arabic/wght.css'
+import '@fontsource/amiri/arabic-400.css'
+import '@fontsource/amiri/arabic-700.css'
 import '@fontsource-variable/jetbrains-mono/wght.css'
 import './tokens.css'
 import './style.css'
+import NahvMermaid from './NahvMermaid.vue'
 
-export default DefaultTheme
+export default {
+  extends: DefaultTheme,
+  enhanceApp ({ app }) {
+    app.component('Mermaid', NahvMermaid)
+  }
+}
