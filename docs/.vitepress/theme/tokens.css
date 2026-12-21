@@ -43,8 +43,8 @@
   --d-mabniy: #6b6760;
 
   /* type */
-  --d-font-serif: 'Literata Variable', Literata, 'Iowan Old Style', Georgia, serif;
   --d-font-sans: 'Onest Variable', Onest, 'Segoe UI', system-ui, sans-serif;
+  --d-font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Consolas, monospace;
   --d-font-arabic: 'Noto Naskh Arabic Variable', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
 
   /* spacing: 30px is one reading line */
@@ -121,7 +121,7 @@
   --vp-c-default-soft: var(--d-surface-sunken);
 
   --vp-font-family-base: var(--d-font-sans);
-  --vp-font-family-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --vp-font-family-mono: var(--d-font-mono);
 
   --vp-nav-bg-color: var(--d-bg);
   --vp-sidebar-bg-color: var(--d-bg);

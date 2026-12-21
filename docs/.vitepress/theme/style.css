@@ -46,7 +46,7 @@ html { -webkit-font-smoothing: antialiased; }
 .VPNavBar .content-body { background-color: var(--d-bg) !important; }
 .VPNavBarTitle .title {
   gap: 10px;
-  font-family: var(--d-font-serif);
+  font-family: var(--d-font-sans);
   font-size: 21px;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -108,21 +108,21 @@ html { -webkit-font-smoothing: antialiased; }
 
 /* ── reading type ── */
 .vp-doc {
-  font-family: var(--d-font-serif);
-  font-size: 18px;
+  font-family: var(--d-font-sans);
+  font-size: 17px;
   line-height: 30px;
   color: var(--d-fg);
 }
-.vp-doc p, .vp-doc li { font-size: 18px; line-height: 30px; }
+.vp-doc p, .vp-doc li { font-size: 17px; line-height: 30px; }
 .vp-doc p { margin: 0 0 var(--d-line); }
 .vp-doc > div > p, .vp-doc > div > ul, .vp-doc > div > ol { max-width: var(--d-measure); }
 .vp-doc ul, .vp-doc ol { padding-left: 1.3em; }
 .vp-doc li + li { margin-top: 6px; }
 .vp-doc li::marker { color: var(--d-fg-subtle); }
-.vp-doc strong { font-weight: 650; }
+.vp-doc strong { font-weight: 600; }
 
 .vp-doc h1, .vp-doc h2, .vp-doc h3, .vp-doc h4 {
-  font-family: var(--d-font-serif);
+  font-family: var(--d-font-sans);
   color: var(--d-fg);
   font-weight: 600;
 }
@@ -248,7 +248,6 @@ html { -webkit-font-smoothing: antialiased; }
 }
 .vp-doc blockquote.q-matn > p:first-child .ar { font-size: 1em; line-height: inherit; }
 .vp-doc blockquote.q-matn > p + p {
-  font-style: italic;
   color: var(--d-fg-muted);
   padding-top: 10px;
   border-top: 1px solid var(--d-border);
@@ -374,7 +373,7 @@ html { -webkit-font-smoothing: antialiased; }
 }
 .VPDocFooter .pager-link:hover { border-color: var(--d-border-strong) !important; }
 .VPDocFooter .pager-link .desc { font-size: 13px; color: var(--d-fg-muted); }
-.VPDocFooter .pager-link .title { font-family: var(--d-font-serif); font-size: 16px; font-weight: 600; color: var(--d-brand); }
+.VPDocFooter .pager-link .title { font-family: var(--d-font-sans); font-size: 16px; font-weight: 600; color: var(--d-brand); }
 
 /* ── footer ── */
 .VPFooter { border-top: 1px solid var(--d-border) !important; background: var(--d-bg) !important; }
@@ -392,7 +391,7 @@ html { -webkit-font-smoothing: antialiased; }
 .nh-mark { width: 64px; height: 64px; }
 .nh-title h1 {
   margin: 0;
-  font-family: var(--d-font-serif);
+  font-family: var(--d-font-sans);
   font-size: 44px;
   line-height: 50px;
   font-weight: 600;
@@ -401,7 +400,7 @@ html { -webkit-font-smoothing: antialiased; }
   color: var(--d-fg);
 }
 .nh-by { margin: 0; font-size: 15px; color: var(--d-fg-muted); }
-.nh-lead { margin: 0; font-family: var(--d-font-serif); font-size: 19px; line-height: 31px; color: var(--d-fg); max-width: 34em; }
+.nh-lead { margin: 0; font-family: var(--d-font-sans); font-size: 18px; line-height: 30px; color: var(--d-fg); max-width: 34em; }
 .nh-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 .nh-btn {
   display: inline-flex;
@@ -442,9 +441,8 @@ html { -webkit-font-smoothing: antialiased; }
   margin-top: 18px;
   padding-top: 14px;
   border-top: 1px solid var(--d-border);
-  font-family: var(--d-font-serif);
-  font-style: italic;
-  font-size: 16px;
+  font-family: var(--d-font-sans);
+  font-size: 15px;
   line-height: 24px;
   color: var(--d-fg-muted);
 }
@@ -452,7 +450,7 @@ html { -webkit-font-smoothing: antialiased; }
 .nh-parts { margin-top: 72px; }
 .nh-parts h2 {
   margin: 0 0 20px;
-  font-family: var(--d-font-serif);
+  font-family: var(--d-font-sans);
   font-size: 26px;
   line-height: 34px;
   font-weight: 600;
@@ -474,7 +472,7 @@ html { -webkit-font-smoothing: antialiased; }
 .nh-part:hover { border-color: var(--d-border-strong); }
 .nh-part .n {
   grid-row: span 2;
-  font-family: var(--d-font-serif);
+  font-family: var(--d-font-sans);
   font-size: 26px;
   line-height: 30px;
   font-weight: 600;
@@ -504,7 +502,7 @@ html { -webkit-font-smoothing: antialiased; }
   .vp-doc h1 { font-size: 30px; line-height: 38px; }
   .vp-doc h2 { font-size: 23px; line-height: 30px; margin-top: 44px; }
   .vp-doc h3 { font-size: 19px; line-height: 26px; }
-  .vp-doc p, .vp-doc li { font-size: 17px; line-height: 28px; }
+  .vp-doc p, .vp-doc li { font-size: 16px; line-height: 28px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

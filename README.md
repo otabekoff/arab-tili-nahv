@@ -31,7 +31,7 @@ Boblardagi «Tekshirish kerak» belgilari va bob boshidagi sariq quti tekshiruv 
 
 ## Dizayn (Daftar)
 
-Sayt Daftar dizayn tizimida: yong'oq rangi (brend), Literata (o'qish matni), Onest (tugmalar, menyu), Noto Naskh Arabic (arabcha).
+Sayt Daftar dizayn tizimida: yong'oq rangi (brend), Onest (matn va menyu), JetBrains Mono (kod), Noto Naskh Arabic (arabcha).
 
 - `docs/.vitepress/theme/tokens.css` — ranglar, shriftlar, oraliqlar, burchaklar (kunduzgi va tungi rejim)
 - `docs/.vitepress/theme/style.css` — komponentlar: sahifa varag'i, xato qutisi, o'zbekcha solishtirish, manba iqtiboslari, o'qituvchi tekshiruvi, jadvallar, mashq bloklari, qiyinlik nuqtalari, bosh sahifa

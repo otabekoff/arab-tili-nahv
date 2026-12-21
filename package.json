@@ -8,11 +8,13 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "@fontsource-variable/literata": "5.3.1",
     "@fontsource-variable/noto-naskh-arabic": "5.3.1",
     "@fontsource-variable/onest": "5.3.2",
     "mermaid": "11.17.2",
     "vitepress": "1.6.4",
     "vitepress-plugin-mermaid": "2.0.17"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.1"
   }
 }
