@@ -67,12 +67,21 @@ async function draw () {
     mermaid.initialize({
       startOnLoad: false,
       securityLevel: 'strict',
+      suppressErrorRendering: true,
       theme: 'base',
       darkMode: dark,
       themeVariables: themeVariables(),
       flowchart: { htmlLabels: true, curve: across ? 'basis' : 'linear', padding: 10, nodeSpacing: 28, rankSpacing: across ? 48 : 40, wrappingWidth: 150, diagramPadding: 4, useMaxWidth: true }
     })
     try {
+      // the first parse on a page can fail while mermaid loads its parts:
+      // try a few times quietly instead of showing mermaid's error picture
+      let ok = false
+      for (let k = 0; k < 4 && !ok; k++) {
+        ok = await mermaid.parse(src, { suppressErrors: true })
+        if (!ok) await new Promise(r => setTimeout(r, 250 * (k + 1)))
+      }
+      if (!ok) throw new Error('parse')
       const { svg: out } = await mermaid.render(`${props.id}-${mine}-${Date.now()}`, src)
       if (mine === run) { svg.value = out; state.value = 'ready' }
     } catch (e) {
