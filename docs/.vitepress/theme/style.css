@@ -47,3 +47,7 @@
 /* Keep diagram labels at the size mermaid measured (VitePress paragraph spacing would clip them) */
 .vp-doc .mermaid p { margin: 0 !important; line-height: 1.5 !important; }
 .vp-doc .mermaid .nodeLabel, .vp-doc .mermaid .edgeLabel { line-height: 1.5; }
+
+/* Let two-line diagram labels show in full */
+.vp-doc .mermaid foreignObject { overflow: visible; }
+.vp-doc .mermaid .label foreignObject > div { overflow: visible !important; }
