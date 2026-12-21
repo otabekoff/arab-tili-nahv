@@ -6,10 +6,12 @@ import '@fontsource-variable/jetbrains-mono/wght.css'
 import './tokens.css'
 import './style.css'
 import NahvMermaid from './NahvMermaid.vue'
+import NahvQuiz from './NahvQuiz.vue'
 
 export default {
   extends: DefaultTheme,
   enhanceApp ({ app }) {
     app.component('Mermaid', NahvMermaid)
+    app.component('NahvQuiz', NahvQuiz)
   }
 }

@@ -34,11 +34,29 @@
   --n-jarr: #15803d;
   --n-jazm: #7e22ce;
   --n-mabniy: #71717a;
+  /* their pale grounds, for diagram boxes */
+  --n-raf-soft: #eef3ff;
+  --n-nasb-soft: #fef2f2;
+  --n-jarr-soft: #effcf3;
+  --n-jazm-soft: #f8f2ff;
+  --n-mabniy-soft: #f4f4f5;
+
+  /* secondary role colour, for diagrams an author colours by hand */
+  --n-teal: #0f766e;
+  --n-teal-soft: #edfbf8;
+
+  /* right and wrong, in tests */
+  --n-ok: #15803d;
+  --n-ok-soft: #effcf3;
+  --n-bad: #dc2626;
+  --n-bad-soft: #fef2f2;
 
   /* type */
   --n-font: 'Onest Variable', Onest, 'Segoe UI', system-ui, sans-serif;
   --n-font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Consolas, monospace;
-  --n-font-arabic: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+  /* Amiri is loaded for Arabic letters only, so Latin letters and digits
+     inside an Arabic line fall through to Onest */
+  --n-font-arabic: 'Amiri', 'Onest Variable', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
 
   /* radius: two sizes only */
   --n-r-sm: 6px;
@@ -68,6 +86,17 @@
   --n-jarr: #4ade80;
   --n-jazm: #c08bff;
   --n-mabniy: #a1a1aa;
+  --n-raf-soft: #17223b;
+  --n-nasb-soft: #2c1719;
+  --n-jarr-soft: #12271a;
+  --n-jazm-soft: #241a36;
+  --n-mabniy-soft: #1d1d21;
+  --n-teal: #2dd4bf;
+  --n-teal-soft: #0f2a27;
+  --n-ok: #4ade80;
+  --n-ok-soft: #12271a;
+  --n-bad: #f87171;
+  --n-bad-soft: #2c1719;
 }
 
 /* VitePress variables, pointed at the tokens */

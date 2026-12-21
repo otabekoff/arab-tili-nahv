@@ -31,6 +31,33 @@ const firstReal = kids => {
   return f
 }
 
+// "ARABIC. — Uzbek translation": where the Arabic part ends (in the inline children)
+const exSplit = kids => {
+  const f = firstReal(kids)
+  if (!kids[f] || kids[f].type !== 'html_inline' || !kids[f].content.startsWith('<span class="ar"')) return null
+  for (let q = f; q < kids.length; q++) {
+    const c = kids[q]
+    if (c.type === 'text') {
+      const m = c.content.match(/\s+[—–]\s+/)
+      const before = m ? c.content.slice(0, m.index) : c.content
+      if (/[A-Za-z]/.test(before)) return null
+      if (m) return /[A-Za-z]/.test(c.content.slice(m.index)) || kids.slice(q + 1).some(k => /[A-Za-z]/.test(k.content || '')) ? { f, q, m } : null
+    } else if (c.type !== 'html_inline') return null
+  }
+  return null
+}
+const applyEx = (state, kids, { f, q, m }) => {
+  const c = kids[q]
+  const head = new state.Token('text', '', 0); head.content = c.content.slice(0, m.index)
+  c.content = c.content.slice(m.index + m[0].length)
+  const oa = new state.Token('html_inline', '', 0); oa.content = '<span class="ex-ar" dir="rtl" lang="ar">'
+  const ca = new state.Token('html_inline', '', 0); ca.content = '</span><span class="ex-tr">'
+  const ct = new state.Token('html_inline', '', 0); ct.content = '</span>'
+  kids.splice(q, 0, head, ca)
+  kids.splice(f, 0, oa)
+  kids.push(ct)
+}
+
 const pips = n => {
   const k = Math.min(n, 3)
   let h = `<span class="pips" role="img" aria-label="Qiyinlik: ${k} / 3">`
@@ -100,7 +127,9 @@ export default function componentsPlugin(md) {
         const f = firstReal(kids)
         const label = kids[f] && kids[f].type === 'strong_open' && kids[f + 1] && kids[f + 1].type === 'text' ? kids[f + 1] : null
         const hit = label && QUOTES.find(([re]) => re.test(label.content.trim()))
-        if (hit) {
+        if (!hit && exSplit(kids)) {
+          t.attrJoin('class', 'q-ex')
+        } else if (hit) {
           t.attrJoin('class', hit[1])
           label.content = label.content.trim().replace(/[:.]$/, '')
           // the text right after the label starts on its own line
@@ -118,6 +147,14 @@ export default function componentsPlugin(md) {
         if (kids[f] && kids[f].type === 'strong_open' && kids[f + 1] && /^Mashq [A-Z]\b/.test(kids[f + 1].content)) {
           t.attrJoin('class', 'p-mashq')
         }
+      }
+
+      // a paragraph "ARABIC. — Uzbek": Arabic on the right, translation on the left
+      if (t.type === 'paragraph_open' && !t.hidden) {
+        const inl = toks[i + 1]
+        const kids = (inl && inl.children) || []
+        const ex = inl && inl.type === 'inline' && exSplit(kids)
+        if (ex) { applyEx(state, kids, ex); t.attrJoin('class', 'p-ex'); continue }
       }
 
       // a paragraph that is only Arabic reads right to left
@@ -143,35 +180,12 @@ export default function componentsPlugin(md) {
         }
         const ex = items.map(li => {
           const inl = toks.slice(li, j).find(x => x.type === 'inline')
-          const kids = (inl && inl.children) || []
-          const f = firstReal(kids)
-          if (!kids[f] || kids[f].type !== 'html_inline' || !kids[f].content.startsWith('<span class="ar"')) return null
-          // the Arabic part runs until the first " — " in a text token; no Latin letters before it
-          for (let q = f; q < kids.length; q++) {
-            const c = kids[q]
-            if (c.type === 'text') {
-              const m = c.content.match(/\s+[—–]\s+/)
-              const before = m ? c.content.slice(0, m.index) : c.content
-              if (/[A-Za-z]/.test(before)) return null
-              if (m) return { inl, f, q, m }
-            } else if (c.type !== 'html_inline') return null
-          }
-          return null
+          const hit = inl && exSplit(inl.children || [])
+          return hit ? { inl, ...hit } : null
         })
         if (items.length > 1 && ex.every(Boolean)) {
           t.attrJoin('class', 'list-ex')
-          ex.forEach(({ inl, f, q, m }) => {
-            const kids = inl.children
-            const c = kids[q]
-            const head = new state.Token('text', '', 0); head.content = c.content.slice(0, m.index)
-            c.content = c.content.slice(m.index + m[0].length)
-            const oa = new state.Token('html_inline', '', 0); oa.content = '<span class="ex-ar" dir="rtl" lang="ar">'
-            const ca = new state.Token('html_inline', '', 0); ca.content = '</span><span class="ex-tr">'
-            const ct = new state.Token('html_inline', '', 0); ct.content = '</span>'
-            kids.splice(q, 0, head, ca)
-            kids.splice(f, 0, oa)
-            kids.push(ct)
-          })
+          ex.forEach(({ inl, f, q, m }) => applyEx(state, inl.children, { f, q, m }))
         }
       }
 

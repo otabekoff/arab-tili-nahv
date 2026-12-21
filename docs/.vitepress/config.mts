@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 import arabicPlugin from './arabic.mjs'
 import componentsPlugin from './components.mjs'
+import quizPlugin from './quiz.mjs'
 import sidebar from './sidebar.json'
 
 // Hosting is not chosen yet. For a sub-folder host (for example GitHub Pages
@@ -16,14 +17,15 @@ export default withMermaid(defineConfig({
   ignoreDeadLinks: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/arab-tili-nahv/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#ffffff' }]
+    ['meta', { name: 'theme-color', content: '#ffffff' }],
+    ['link', { rel: 'apple-touch-icon', href: '/arab-tili-nahv/logo.svg' }]
   ],
   markdown: {
-    config: md => { md.use(arabicPlugin); md.use(componentsPlugin) }
+    config: md => { md.use(quizPlugin); md.use(arabicPlugin); md.use(componentsPlugin) }
   },
   themeConfig: {
-    logo: { light: '/logo.svg', dark: '/logo-dark.svg', alt: '' },
-    siteTitle: 'Nahv',
+    logo: { light: '/wordmark.svg', dark: '/wordmark-dark.svg', alt: 'Nahv' },
+    siteTitle: false,
     nav: [
       { text: 'Kirish', link: '/kirish' },
       { text: 'Test', link: '/kirish-testi' },
@@ -52,5 +54,5 @@ export default withMermaid(defineConfig({
     footer: { message: 'Arab tili grammatikasi: Nahv', copyright: '© Otabek Sadiridinov' }
   },
   mermaid: {},
-  mermaidPlugin: { class: 'mermaid' }
+  mermaidPlugin: { class: 'diagram' }
 }))
