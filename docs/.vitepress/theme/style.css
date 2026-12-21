@@ -299,7 +299,7 @@ html { -webkit-font-smoothing: antialiased; }
 /* ── tables ── */
 .vp-doc table {
   display: block;
-  width: max-content;
+  width: fit-content;
   max-width: 100%;
   overflow-x: auto;
   margin: var(--d-line) 0;
