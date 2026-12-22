@@ -157,6 +157,75 @@ function paint (el, src) {
   })
 }
 
+// make each box at least as wide as its text, as the text is drawn now.
+// Mermaid measures labels once; if the font or the browser draws them wider
+// later (Windows, slow font load), the box grows around its centre, so the
+// arrows still meet it.
+function fit (el) {
+  const vb = el.viewBox && el.viewBox.baseVal
+  const ratio = vb && vb.width ? el.getBoundingClientRect().width / vb.width : 1
+  if (!ratio) return
+  let changed = false
+  for (const g of el.querySelectorAll('g.node')) {
+    const fo = g.querySelector('foreignObject')
+    const lab = fo && fo.querySelector('.nodeLabel')
+    if (!lab) continue
+    const div = fo.firstElementChild
+    const foW = parseFloat(fo.getAttribute('width')) || 0
+    // the text's own width: an unwrapped line, or the widest wrapped line
+    const r = document.createRange(); r.selectNodeContents(lab)
+    let need = 0
+    for (const b of r.getClientRects()) need = Math.max(need, b.width)
+    need = Math.max(need, div ? div.scrollWidth * (div.getBoundingClientRect().width / (div.offsetWidth || 1)) : 0) / ratio
+    let d = Math.ceil(need + 2 - foW)
+    // a wrapped label that now takes more lines than its box is tall: give it width until it fits
+    const foH = parseFloat(fo.getAttribute('height')) || 0
+    if (div && div.style.width && div.scrollHeight > foH + 1) {
+      const w0 = parseFloat(div.style.width)
+      let w = w0
+      while (div.scrollHeight > foH + 1 && w < w0 * 1.8) { w += 8; div.style.width = w + 'px'; div.style.maxWidth = 'none' }
+      d = Math.max(d, Math.ceil(w - w0))
+      div.style.width = w0 + 'px'
+    }
+    if (d <= 0) continue
+    changed = true
+    fo.setAttribute('width', foW + d)
+    if (div && div.style.width) div.style.width = (parseFloat(div.style.width) + d) + 'px'
+    if (div) div.style.maxWidth = 'none'
+    const lg = fo.parentElement
+    const m = (lg.getAttribute('transform') || '').match(/translate\(\s*(-?[\d.]+)[ ,]+(-?[\d.]+)\s*\)/)
+    if (m) lg.setAttribute('transform', `translate(${+m[1] - d / 2}, ${m[2]})`)
+    for (const rect of g.querySelectorAll(':scope > rect, :scope > g > rect')) {
+      const w = parseFloat(rect.getAttribute('width'))
+      if (!w) continue
+      rect.setAttribute('x', parseFloat(rect.getAttribute('x')) - d / 2)
+      rect.setAttribute('width', w + d)
+    }
+    for (const poly of g.querySelectorAll(':scope > polygon, :scope > g > polygon')) {
+      const pts = (poly.getAttribute('points') || '').trim().split(/\s+/).map(p => p.split(',').map(Number))
+      const xs = pts.map(p => p[0]), mid = (Math.min(...xs) + Math.max(...xs)) / 2
+      poly.setAttribute('points', pts.map(([x, y]) => `${x + (x > mid ? d / 2 : x < mid ? -d / 2 : 0)},${y}`).join(' '))
+    }
+    for (const path of g.querySelectorAll(':scope > path, :scope > g > path')) {
+      // a shape drawn as a path: stretch it sideways around its centre
+      const bb = path.getBBox()
+      if (!bb.width) continue
+      const k = (bb.width + d) / bb.width, cx = bb.x + bb.width / 2
+      path.setAttribute('transform', `translate(${cx} 0) scale(${k} 1) translate(${-cx} 0)`)
+      path.style.vectorEffect = 'non-scaling-stroke'
+    }
+  }
+  if (changed && vb) {
+    const bb = el.getBBox(), pad = 8
+    const x0 = Math.min(vb.x, bb.x - pad), x1 = Math.max(vb.x + vb.width, bb.x + bb.width + pad)
+    if (x0 < vb.x || x1 > vb.x + vb.width) {
+      el.setAttribute('viewBox', `${x0} ${vb.y} ${x1 - x0} ${vb.height}`)
+      const mw = parseFloat(el.style.maxWidth)
+      if (mw) el.style.maxWidth = (mw + (x1 - x0 - vb.width)) + 'px'
+    }
+  }
+}
+
 // leave a little air between an arrow and the box it touches
 function gaps (el, gap = 5) {
   for (const p of el.querySelectorAll('.edgePaths path, path.flowchart-link, path[data-edge="true"]')) {
@@ -229,7 +298,7 @@ async function draw () {
       state.value = 'ready'
       await nextTick()
       const el = view.value && view.value.querySelector('svg')
-      if (el) { paint(el, raw); gaps(el) }
+      if (el) { paint(el, raw); gaps(el); fit(el) }
     } catch (e) {
       if (mine === run) { svg.value = '<p class="diagram-error">Diagrammani chizib bo\'lmadi.</p>'; state.value = 'error' }
     } finally {
@@ -302,12 +371,21 @@ function onUp (e) {
   if (ptrs.size < 2) pinch = null
 }
 
+// fonts that arrive after drawing can widen the text: check the boxes again
+const refit = () => { const el = view.value && view.value.querySelector('svg'); if (el && state.value === 'ready') fit(el) }
+
 onMounted(async () => {
+  document.fonts?.addEventListener?.('loadingdone', refit)
+  window.addEventListener('nahv-refit', refit)
   await document.fonts?.ready
   observer = new MutationObserver(() => draw())
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] })
   await draw()
 })
 
-onUnmounted(() => observer && observer.disconnect())
+onUnmounted(() => {
+  observer && observer.disconnect()
+  document.fonts?.removeEventListener?.('loadingdone', refit)
+  window.removeEventListener('nahv-refit', refit)
+})
 </script>
