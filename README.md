@@ -35,8 +35,11 @@ Oddiy o'qish sahifasi: kulrang fon, bitta urg'u rangi (oxra), kuchli ranglar faq
 
 - `docs/.vitepress/theme/tokens.css` — ranglar, shriftlar, burchaklar (kunduzgi va tungi rejim)
 - `docs/.vitepress/theme/style.css` — komponentlar: xato qutisi, manba iqtiboslari, o'qituvchi tekshiruvi, misol gaplar (ikki ustun), jadvallar, diagrammalar, bosh sahifa
-- `docs/.vitepress/theme/NahvMermaid.vue` — diagrammalarni sayt ranglarida, birma-bir chizadi
+- `docs/.vitepress/theme/NahvMermaid.vue` — diagrammalarni sayt ranglarida, birma-bir chizadi; yuqori o'ng burchakdagi tugma surish va kattalashtirishni yoqadi (sichqoncha g'ildiragi, sudrash, ikki barmoq)
+- `docs/.vitepress/quiz.mjs` va `theme/NahvQuiz.vue` — testlarni bittadan savol qilib ko'rsatadi; javob kaliti shu qismning `javoblar.md` faylidan olinadi (bob testi darhol tekshiriladi, imtihon va darajani aniqlash testi oxirida)
 - `docs/.vitepress/components.mjs` — takrorlanuvchi bloklarga klass beradi, bob nomidagi arabchani alohida qatorga oladi
-- `docs/public/logo.svg`, `logo-dark.svg`, `favicon.svg` — logo: oxra kvadrat ichida «ن»
+- `docs/public/wordmark.svg`, `wordmark-dark.svg` — yuqori panel logosi «nahv»; `logo.svg`, `logo-dark.svg`, `favicon.svg` — kvadrat logo: oxra kvadrat ichida «ن»
+
+Diagramma qutilari vazifasiga qarab rang oladi: boshlanish — qalin chiziq, savol — oxra, natija — kulrang fon, holat nomi bilan boshlangan quti (marfu', mansub, majrur, majzum, mabniy) — shu holat rangi. Qutiga o'zingiz rang berish uchun: `A[Matn]:::raf` (raf, nasb, jarr, jazm, mabniy, accent, info, ok, warn, bad, teal, muted).
 
 Ranglar qoidasi: ko'k, qizil, yashil va binafsha faqat to'rt holat (raf', nasb, jarr, jazm) uchun; to'q sariq faqat ko'p uchraydigan xato belgisi uchun; oxra faqat havola, tanlangan bo'lim va asosiy tugma uchun.
