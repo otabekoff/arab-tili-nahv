@@ -712,3 +712,127 @@ html { -webkit-font-smoothing: antialiased; }
 .vp-doc .nq-plain .nq-text.is-ar { text-align: left; }
 /* in a test the case words keep the text colour: green and red mean right and wrong here */
 .vp-doc .nq .case { color: inherit; font-weight: inherit; }
+
+/* ── draft edition: a grey tag by the logo, one note on the home page and in the introduction ── */
+.draft-tag {
+  padding: 0 7px;
+  border: 1px solid var(--n-line-strong);
+  border-radius: var(--n-r-sm);
+  color: var(--n-fg-muted);
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.draft-note { margin: 0 0 28px; padding: 14px 18px; border-radius: var(--n-r); background: var(--n-bg-soft); }
+.draft-note p, .vp-doc .draft-note p { margin: 0; font-size: 15px; line-height: 24px; color: var(--n-fg-muted); }
+.draft-note b { color: var(--n-fg); font-weight: 600; }
+.draft-note p + p { margin-top: 6px; }
+.draft-note a { color: var(--n-accent); font-weight: 500; }
+.draft-note a:hover { color: var(--n-accent-hover); }
+.nahv-home .draft-note { margin: 56px 0 0; }
+.nahv-home .draft-note + .nh-parts { margin-top: 56px; }
+
+/* the number of an open point, at the end of its line */
+.vp-doc .tk-mark { white-space: nowrap; font-size: 13px; }
+.vp-doc .tk-mark a { color: var(--n-warning); text-decoration-color: color-mix(in srgb, var(--n-warning) 40%, transparent); }
+.vp-doc .tk-mark, .vp-doc .tekshir, .vp-doc .tk-rest li { scroll-margin-top: calc(var(--vp-nav-height) + 64px); }
+
+/* ── the teacher's form ── */
+.vp-doc .tk { padding: 24px 0; border-top: 1px solid var(--n-line); scroll-margin-top: calc(var(--vp-nav-height) + 48px); }
+.vp-doc .tk p { margin: 0 0 8px; }
+.vp-doc .tk .tk-no { margin: 0; font-size: 13px; line-height: 20px; color: var(--n-fg-subtle); font-variant-numeric: tabular-nums; }
+.vp-doc .tk h3 { margin: 0 0 8px; font-size: 18px; line-height: 28px; scroll-margin-top: calc(var(--vp-nav-height) + 72px); }
+.vp-doc .tk h3:focus { outline: none; }
+.vp-doc .tk-now, .vp-doc .tk-src { font-size: 15px; line-height: 26px; color: var(--n-fg-muted); }
+.vp-doc .tk-now b, .vp-doc .tk-src b { font-weight: 600; color: var(--n-fg); }
+.vp-doc .tk-to { font-size: 15px; line-height: 24px; }
+.vp-doc .tk-lead { color: var(--n-fg-muted); }
+/* in the form green and red would read as right and wrong, so case words stay plain */
+.vp-doc .tk-form .case { color: inherit; font-weight: inherit; }
+
+.tk-opts { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 10px; }
+.tk-opt { position: relative; display: inline-flex; cursor: pointer; }
+.tk-opt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.tk-opt > span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 4px 16px;
+  border: 1px solid var(--n-line-strong);
+  border-radius: var(--n-r-sm);
+  background: var(--n-bg);
+  color: var(--n-fg);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+  transition: background-color var(--n-fast) ease-out, border-color var(--n-fast) ease-out;
+}
+.tk-opt:hover > span { background: var(--n-bg-hover); }
+.tk-opt input:checked + span { border-color: var(--n-accent); background: var(--n-accent-soft); color: var(--n-accent); }
+.tk-opt input:focus-visible + span { outline: 2px solid var(--n-accent); outline-offset: 2px; }
+
+.tk-t, .tk-send input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--n-line);
+  border-radius: var(--n-r-sm);
+  background: var(--n-bg);
+  color: var(--n-fg);
+  font: 400 16px/24px 'Onest Variable', Onest, 'Amiri', sans-serif;
+  resize: vertical;
+  field-sizing: content;
+}
+.tk-t::placeholder { color: var(--n-fg-subtle); }
+.tk-t:hover, .tk-send input:hover { border-color: var(--n-line-strong); }
+.tk-t:focus, .tk-send input:focus { border-color: var(--n-accent); outline: 2px solid var(--n-accent); outline-offset: -1px; }
+
+.tk-send label { display: block; margin: 16px 0 6px; font-size: 14px; line-height: 20px; font-weight: 600; }
+.tk-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.tk-acts button { height: 44px; }
+.vp-doc .tk-say { min-height: 24px; margin: 10px 0; font-size: 15px; line-height: 24px; }
+.vp-doc .tk-form details { margin: 12px 0; }
+.vp-doc .tk-form summary { font-size: 15px; line-height: 28px; color: var(--n-fg-muted); cursor: pointer; }
+.vp-doc .tk-form summary:hover { color: var(--n-fg); }
+.vp-doc .tk-out {
+  margin: 8px 0 0;
+  padding: 14px 16px;
+  max-height: 320px;
+  overflow: auto;
+  border-radius: var(--n-r);
+  background: var(--n-bg-soft);
+  font: 400 15px/26px 'Onest Variable', Onest, 'Amiri', sans-serif;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.tk-reset button { min-height: 44px; color: var(--n-fg-muted); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.tk-reset button:hover { color: var(--n-fg); }
+.vp-doc .tk-rest { margin-top: 40px !important; padding-top: 20px; border-top: 1px solid var(--n-line); }
+.vp-doc .tk-rest li { font-size: 15px; line-height: 26px; color: var(--n-fg-muted); }
+.vp-doc .tk-rest li b { font-weight: 600; color: var(--n-fg); }
+
+/* how far the teacher is: stays at the foot of the screen */
+.tk-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 32px;
+  padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--n-line);
+  background: var(--n-bg);
+}
+.tk-count { font-size: 14px; color: var(--n-fg-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tk-count b { color: var(--n-fg); font-weight: 650; }
+.tk-track { flex: 1; height: 4px; border-radius: 2px; background: var(--n-line); overflow: hidden; }
+.tk-track i { display: block; width: 0; height: 100%; background: var(--n-accent); }
+.vp-doc .tk-bar a.nq-primary { color: var(--n-on-accent); text-decoration: none; font-weight: 600; }
+@media (max-width: 640px) {
+  .tk-bar { gap: 8px; }
+  .tk-bar .nq-ghost, .tk-bar .nq-primary { padding: 0 12px; }
+  .tk-track { min-width: 20px; }
+}

@@ -25,6 +25,10 @@ npm run docs:preview  # tayyor saytni ko'rish
 - `docs/qism-NN/` — har bir qism: `index.md` (qism haqida), `bob-NNN.md` (boblar), `imtihon.md`, `javoblar.md`
 - `docs/ilova/` — atamalar lug'ati, so'zlik (3 sahifa), ko'rsatkich
 - `docs/tekshiruv.md` — o'qituvchi uchun tekshiruv ro'yxati (har bir band `#tk-N` havolasi bilan)
+- `docs/.vitepress/review-data.mjs` — o'qituvchiga beriladigan savollar, javob variantlari va har bir bandning bobdagi joyi. Band hal bo'lsa, `t: 'x'` qiling va `why` yozing: u ro'yxatdan va bob boshidagi qutidan chiqadi
+- `docs/.vitepress/review.mjs` — ro'yxatni javob shakliga aylantiradi va boblarga №N belgilarini qo'yadi
+- `docs/.vitepress/theme/review-form.mjs`, `NahvReview.vue` — javob shakli. Javoblar o'qituvchining brauzerida turadi, u ularni matn qilib yuboradi
+- `docs/.vitepress/theme/NahvDraft.vue` — «Qoralama» yorlig'i. O'chirish uchun `config.mts` da `draft: false`
 - `docs/.vitepress/arabic.mjs` — arabcha matnni Amiri shriftida, o'ngdan chapga ko'rsatadi va i'rob so'zlarini rang bilan belgilaydi (raf' ko'k, nasb qizil, jarr yashil, jazm binafsha, mabniy kulrang)
 
 Boblardagi «Tekshirish kerak» belgilari va bob boshidagi sariq quti tekshiruv ro'yxatidagi tegishli bandga olib boradi.

@@ -35,6 +35,8 @@ import { withBase } from 'vitepress'
 </figure>
 </section>
 
+<NahvDraft />
+
 <section class="nh-parts">
 <h2>Kitob qismlari</h2>
 <ol class="nh-list">

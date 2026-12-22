@@ -4,6 +4,8 @@ title: "Kirish. Kitobdan qanday foydalanish kerak"
 
 # Kirish. Kitobdan qanday foydalanish kerak
 
+<NahvDraft />
+
 Assalomu alaykum, aziz o'quvchi!
 
 Qo'lingizdagi kitob — «Arab tili grammatikasi: Nahv». U arab tilining **nahv** (gap qurilishi va so'z oxirining o'zgarishi) ilmini o'zbek tilida, oddiy va tushunarli so'zlar bilan, boshidan oxirigacha o'rgatadi. Bu sahifalarda kitob qanday tuzilgani, undan qanday foydalanish va qayerdan boshlash kerakligini bilib olasiz. Ularni o'qishga o'n-o'n besh daqiqa sarflang: keyin butun kitob bo'ylab yo'lingiz ancha oson bo'ladi.

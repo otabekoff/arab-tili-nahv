@@ -3,6 +3,8 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 import arabicPlugin from './arabic.mjs'
 import componentsPlugin from './components.mjs'
 import quizPlugin from './quiz.mjs'
+import reviewPlugin from './review.mjs'
+import { TEACHER_COUNT } from './review-data.mjs'
 import sidebar from './sidebar.json'
 
 // Hosting is not chosen yet. For a sub-folder host (for example GitHub Pages
@@ -21,11 +23,13 @@ export default withMermaid(defineConfig({
     ['link', { rel: 'apple-touch-icon', href: '/arab-tili-nahv/logo.svg' }]
   ],
   markdown: {
-    config: md => { md.use(quizPlugin); md.use(arabicPlugin); md.use(componentsPlugin) }
+    config: md => { md.use(quizPlugin); md.use(reviewPlugin); md.use(arabicPlugin); md.use(componentsPlugin) }
   },
   themeConfig: {
     logo: { light: '/wordmark.svg', dark: '/wordmark-dark.svg', alt: 'Nahv' },
     siteTitle: false,
+    // the draft label on the site; set to false once the teacher has checked the book
+    draft: { count: TEACHER_COUNT },
     nav: [
       { text: 'Kirish', link: '/kirish' },
       { text: 'Test', link: '/kirish-testi' },
