@@ -186,6 +186,14 @@ export default function componentsPlugin(md) {
         if (items.length > 1 && ex.every(Boolean)) {
           t.attrJoin('class', 'list-ex')
           ex.forEach(({ inl, f, q, m }) => applyEx(state, inl.children, { f, q, m }))
+        } else if (items.length && items.every(li => {
+          // a list whose items start with Arabic: its lines need room for Amiri's marks
+          const inl = toks.slice(li, j).find(x => x.type === 'inline')
+          const kids = (inl && inl.children) || []
+          const f = firstReal(kids)
+          return kids[f] && kids[f].type === 'html_inline' && kids[f].content.startsWith('<span class="ar"')
+        })) {
+          t.attrJoin('class', 'list-ar')
         }
       }
 

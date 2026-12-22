@@ -166,7 +166,17 @@ html { -webkit-font-smoothing: antialiased; }
   counter-increment: ex;
 }
 .vp-doc ol.list-ex > li::before { content: counter(ex); color: var(--n-fg-subtle); font-size: 14px; font-variant-numeric: tabular-nums; }
-.vp-doc ul.list-ex > li::before { content: ''; }
+/* a list without numbers has no number column */
+.vp-doc ul.list-ex > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.vp-doc ul.list-ex > li::before { content: none; }
+.vp-doc ul.list-ex .ex-tr { grid-column: 1; }
+.vp-doc ul.list-ex .ex-ar { grid-column: 2; }
+
+/* a list of Arabic lines: taller lines, so the marks above and below never touch */
+.vp-doc .list-ar > li { line-height: 44px; margin: 0; }
+.vp-doc .list-ar > li + li { margin-top: 2px; }
+.vp-doc .list-ar > li .ar { font-size: 1.3em; line-height: 1; }
+.vp-doc .list-ar > li::marker { color: var(--n-fg-subtle); font-variant-numeric: tabular-nums; }
 .vp-doc .list-ex .ex-ar { grid-column: 3; grid-row: 1; font-family: var(--n-font-arabic); font-size: 22px; line-height: 38px; text-align: right; }
 .vp-doc .list-ex .ex-ar .ar { font-size: 1em; line-height: inherit; }
 .vp-doc .list-ex .ex-tr { grid-column: 2; grid-row: 1; color: var(--n-fg-muted); }
@@ -174,6 +184,8 @@ html { -webkit-font-smoothing: antialiased; }
   .vp-doc .list-ex > li { grid-template-columns: 24px minmax(0, 1fr); gap: 2px 10px; }
   .vp-doc .list-ex .ex-ar { grid-column: 2; grid-row: 1; }
   .vp-doc .list-ex .ex-tr { grid-column: 2; grid-row: 2; }
+  .vp-doc ul.list-ex > li { grid-template-columns: minmax(0, 1fr); }
+  .vp-doc ul.list-ex .ex-ar, .vp-doc ul.list-ex .ex-tr { grid-column: 1; }
 }
 
 /* one example line in a paragraph or a callout: the same two columns */
